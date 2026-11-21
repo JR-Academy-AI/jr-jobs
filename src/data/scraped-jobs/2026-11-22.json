@@ -1,0 +1,79 @@
+{
+  "date": "2026-11-22",
+  "generatedAt": "2026-11-22T07:30:00+10:00",
+  "auMode": "主高峰",
+  "cnMode": "秋招",
+  "sources": [
+    "careers.nab.com.au",
+    "nowcoder.com",
+    "join.qq.com"
+  ],
+  "stats": {
+    "auCandidates": 40,
+    "auLive": 1,
+    "cnCandidates": 25,
+    "cnLive": 4
+  },
+  "jobs": [
+    {
+      "market": "AU",
+      "title": "Consultant Data Scientist Marketing",
+      "company": "NAB",
+      "location": "Melbourne CBD / Sydney CBD",
+      "category": "Data Scientist",
+      "level": "Mid",
+      "applyUrl": "https://careers.nab.com.au/jobs/consultant-data-scientist-marketing-vic-melbourne-cbd-vic-australia-nsw-sydney-cbd-nsw-australia-wide-b05fe2a5-8195-41b1-88ed-92933a8e7041",
+      "description": "Requirements include strong Python engineering and machine learning fundamentals. Strong Python software engineering skills, with experience building modular, tested and maintainable production systems, not only exploratory notebooks. This role works across LLM, agentic and machine learning to deliver marketing analytics capabilities.",
+      "snippet": "Requirements include strong Python engineering and machine learning fundamentals. Strong Python software engineering skills, with experience building modular, tested and maintainable production systems, not only exploratory notebooks. This role works across LLM, agentic and machine learning to deliver marketing analytics capabilities.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "AI算法工程师",
+      "company": "广联达",
+      "location": "西安 / 上海 / 北京",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/466404",
+      "description": "职责涵盖模型预训练、微调、量化压缩和推理加速等，要求硕士及以上学历，并熟悉LLM/VLM与RAG、Agent等技术（广联达校招 27届校招-AI算法工程师 2026最新招聘求职信息，地点：西安,上海,北京；2027届毕业生，硕士及以上学历，计算机、人工智能、软件工程、电子信息、数学、统计学等相关专业）",
+      "snippet": "职责涵盖模型预训练、微调、量化压缩和推理加速等，要求硕士及以上学历，并熟悉LLM/VLM与RAG、Agent等技术（广联达校招 27届校招-AI算法工程师 2026最新招聘求职信息，地点：西安,上海,北京；2027届毕业生，硕士及以上学历，计算机、人工智能、软件工程、电子信息、数学、统计学等相关专业）",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "算法工程师-AIGC基模方向",
+      "company": "Shopee",
+      "location": "深圳",
+      "category": "ML Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/462200",
+      "description": "深圳虾皮的AIGC算法岗位位于深圳，要求2027届硕士及以上学历，熟悉Transformer、Diffusion等模型架构（2027届应届毕业生，计算机、人工智能、数学等相关专业，硕士及以上学历；具有扎实的机器学习、深度学习基础）",
+      "snippet": "深圳虾皮的AIGC算法岗位位于深圳，要求2027届硕士及以上学历，熟悉Transformer、Diffusion等模型架构（2027届应届毕业生，计算机、人工智能、数学等相关专业，硕士及以上学历；具有扎实的机器学习、深度学习基础）",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "AI全栈开发工程师",
+      "company": "阿里巴巴",
+      "location": "杭州 / 北京",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/439563",
+      "description": "2027届实习，工作地点为杭州和北京，要求具备前端与Python基础，并熟悉LangChain等框架（AI全栈开发工程师-阿里巴巴2027届实习生，负责产品业务系统的全栈开发，构建基于大模型的应用系统，包括RAG、Agent架构和业务知识库）",
+      "snippet": "2027届实习，工作地点为杭州和北京，要求具备前端与Python基础，并熟悉LangChain等框架（AI全栈开发工程师-阿里巴巴2027届实习生，负责产品业务系统的全栈开发，构建基于大模型的应用系统，包括RAG、Agent架构和业务知识库）",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "Agent开发工程师",
+      "company": "腾讯",
+      "location": "深圳 / 北京 / 上海",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://join.qq.com/post_detail.html?postId=1282707398326592512",
+      "description": "腾讯2027届Agent开发工程师职责：设计多Agent协作框架、任务规划与工具调用模块；要求掌握Python、TypeScript或Go等语言，熟悉Planning、Memory、Tool Use、Reflection等机制，以及LangGraph、AutoGen等框架",
+      "snippet": "腾讯2027届Agent开发工程师职责：设计多Agent协作框架、任务规划与工具调用模块；要求掌握Python、TypeScript或Go等语言，熟悉Planning、Memory、Tool Use、Reflection等机制，以及LangGraph、AutoGen等框架",
+      "descriptionSource": "search-snippet"
+    }
+  ]
+}
