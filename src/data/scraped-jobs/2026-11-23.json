@@ -1,0 +1,90 @@
+{
+  "date": "2026-11-23",
+  "generatedAt": "2026-11-23T07:30:00+10:00",
+  "auMode": "主高峰",
+  "cnMode": "秋招",
+  "sources": [
+    "seek.com.au",
+    "nowcoder.com"
+  ],
+  "stats": {
+    "auCandidates": 3,
+    "auLive": 1,
+    "cnCandidates": 9,
+    "cnLive": 5
+  },
+  "jobs": [
+    {
+      "market": "AU",
+      "title": "Senior Data Engineer",
+      "company": "Macquarie Group",
+      "location": "Sydney NSW",
+      "category": "Data Engineer",
+      "level": "Senior",
+      "applyUrl": "https://www.seek.com.au/job/58878785",
+      "description": "Macquarie Group has a Senior Data Engineer role in Sydney. Requirements include Spark, Presto or Trino, and AWS experience. The role requires strong knowledge of Spark (preferably using Python), familiarity with big data querying tools, data warehousing/ETL concepts, and CI/CD tools.",
+      "snippet": "Macquarie Group has a Senior Data Engineer role in Sydney. Requirements include Spark, Presto or Trino, and AWS experience. The role requires strong knowledge of Spark (preferably using Python), familiarity with big data querying tools, data warehousing/ETL concepts, and CI/CD tools.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "算法实习生-LLM与AI Agent",
+      "company": "商汤科技",
+      "location": "北京",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/294620",
+      "description": "工作内容是参与LLM与AI Agent方向的研究，并优化LLM、Agent模型，学历要求为本科及以上。",
+      "snippet": "工作内容是参与LLM与AI Agent方向的研究，并优化LLM、Agent模型，学历要求为本科及以上。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "AI数据工程师",
+      "company": "华为云",
+      "location": "上海",
+      "category": "Data Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/420551",
+      "description": "岗位职责：1、数据处理与优化：负责数据采集、清洗、标注、增强等数据处理。要求熟悉SQL、Python以及Spark/Flink等工具。薪资：20-30，地点：上海. 投递截止2027年10月26日",
+      "snippet": "岗位职责：1、数据处理与优化：负责数据采集、清洗、标注、增强等数据处理。要求熟悉SQL、Python以及Spark/Flink等工具。薪资：20-30，地点：上海. 投递截止2027年10月26日",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "AI模型工程师",
+      "company": "华为",
+      "location": "北京/上海/西安/东莞",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/462519",
+      "description": "AI模型工程师岗位涉及大模型预训练与微调，并研究RLHF/DPO等对齐算法。学历要求为本科及以上，薪资标注为20K-50K·16薪。工作城市：北京 / 上海 / 西安 / 东莞",
+      "snippet": "AI模型工程师岗位涉及大模型预训练与微调，并研究RLHF/DPO等对齐算法。学历要求为本科及以上，薪资标注为20K-50K·16薪。工作城市：北京 / 上海 / 西安 / 东莞",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "推荐广告算法实习生",
+      "company": "京东",
+      "location": "北京",
+      "category": "ML Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/69052",
+      "description": "电商领域推荐系统方向，负责召回算法模型和策略调优，广告场景下的核心业务指标提升；开展大模型技术在推荐系统的算法研究、实现、落地。要求2027年应届毕业，本科及以上，熟悉SFT、强化学习、COT推理等",
+      "snippet": "电商领域推荐系统方向，负责召回算法模型和策略调优，广告场景下的核心业务指标提升；开展大模型技术在推荐系统的算法研究、实现、落地。要求2027年应届毕业，本科及以上，熟悉SFT、强化学习、COT推理等",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "算法工程师（27届秋招）",
+      "company": "滴滴",
+      "location": "北京",
+      "category": "ML Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/460167",
+      "description": "岗位职责：1、参与公司核心算法的设计与开发，成果将应用于滴滴各产品线；2、构建高效率的算法平台，优化各环节的司机乘客体验。任职要求：2027届本科及以上学历毕业生，计算机、电子工程、自动化、数学等相关专业。投递时间：2026年8月13日-2027年8月31日",
+      "snippet": "岗位职责：1、参与公司核心算法的设计与开发，成果将应用于滴滴各产品线；2、构建高效率的算法平台，优化各环节的司机乘客体验。任职要求：2027届本科及以上学历毕业生，计算机、电子工程、自动化、数学等相关专业。投递时间：2026年8月13日-2027年8月31日",
+      "descriptionSource": "search-snippet"
+    }
+  ]
+}
