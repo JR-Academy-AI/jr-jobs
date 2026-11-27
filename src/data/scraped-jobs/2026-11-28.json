@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-28",
+  "generatedAt": "2026-11-28T07:30:00+10:00",
+  "auMode": "主高峰",
+  "cnMode": "秋招",
+  "sources": [
+    "seek.com.au",
+    "careers.alintaenergy.com.au",
+    "nowcoder.com"
+  ],
+  "stats": {
+    "auCandidates": 18,
+    "auLive": 2,
+    "cnCandidates": 22,
+    "cnLive": 5
+  },
+  "jobs": [
+    {
+      "market": "AU",
+      "title": "Senior Data Scientist",
+      "company": "Toyota Finance Australia",
+      "location": "Sydney NSW",
+      "category": "Data Scientist",
+      "level": "Senior",
+      "applyUrl": "https://www.seek.com.au/job/55464951",
+      "description": "Responsibilities include designing and developing the approach for operational execution of model scoring and the closed loop feedback paths. The role includes researching and validating algorithms, optimising machine learning and OCR solutions, and designing how model scoring runs in operations. The role also involves mentoring junior staff.",
+      "snippet": "Responsibilities include designing and developing the approach for operational execution of model scoring and the closed loop feedback paths. The role includes researching and validating algorithms, optimising machine learning and OCR solutions, and designing how model scoring runs in operations. The role also involves mentoring junior staff.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Data Scientist",
+      "company": "Alinta Energy",
+      "location": "Melbourne VIC",
+      "category": "Data Scientist",
+      "level": "Mid",
+      "applyUrl": "https://careers.alintaenergy.com.au/jobs/data-scientist-melbourne-vic-australia",
+      "description": "Qualifications: Applicants need a tertiary degree in statistics, mathematics, computer science, data science or a related field. They also need demonstrated experience building and deploying predictive or statistical models in a commercial environment. Strong capability in SQL, Python or R, with experience working across large and complex datasets.",
+      "snippet": "Qualifications: Applicants need a tertiary degree in statistics, mathematics, computer science, data science or a related field. They also need demonstrated experience building and deploying predictive or statistical models in a commercial environment. Strong capability in SQL, Python or R, with experience working across large and complex datasets.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "MPID-AIGC算法工程师",
+      "company": "Shopee",
+      "location": "深圳",
+      "category": "ML Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/461351",
+      "description": "Responsibilities also include tracking AIGC and multimodal large-model research and moving new methods into applied use. Basic requirements: Candidates need a master's or higher in computing, AI, or math, graduating in 2027. They should have a solid grounding in machine learning and deep learning, familiarity with architectures like Transformer, Diffusion, and Flow Matching, and proficiency in Python and PyTorch.",
+      "snippet": "Responsibilities also include tracking AIGC and multimodal large-model research and moving new methods into applied use. Basic requirements: Candidates need a master's or higher in computing, AI, or math, graduating in 2027. They should have a solid grounding in machine learning and deep learning, familiarity with architectures like Transformer, Diffusion, and Flow Matching, and proficiency in Python and PyTorch.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "大模型算法工程师",
+      "company": "虎牙",
+      "location": "广州",
+      "category": "ML Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/463662",
+      "description": "Responsibilities list post-training work including CPT, SFT, RL, plus training-data mining, cleaning, synthesis and quality optimization. Requirements: Candidates need a master's degree or higher in a related field such as computer science, AI, or statistics. The listing asks for solid deep-learning foundations, familiarity with the Transformer architecture, and strong Python plus PyTorch skills.",
+      "snippet": "Responsibilities list post-training work including CPT, SFT, RL, plus training-data mining, cleaning, synthesis and quality optimization. Requirements: Candidates need a master's degree or higher in a related field such as computer science, AI, or statistics. The listing asks for solid deep-learning foundations, familiarity with the Transformer architecture, and strong Python plus PyTorch skills.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "AI模型工程师-Agent技术",
+      "company": "华为",
+      "location": "深圳",
+      "category": "ML Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/464143",
+      "description": "岗位职责：工作重点是Agent的上下文管理、规划推理和工具调用能力，支撑信息获取、代码生成、办公文档和GUI操控等智能体的构建；搭建面向预训练和后训练的数据生产管线，涵盖复杂任务规划、长程轨迹交互和多步工具编排。任职要求：人工智能、机器学习、自然语言处理、计算机或统计数学等相关专业背景；扎实的算法研究和代码实现能力，理解大语言模型、Agent架构和强化学习，熟悉主流AI框架与分布式训练系统。",
+      "snippet": "岗位职责：工作重点是Agent的上下文管理、规划推理和工具调用能力，支撑信息获取、代码生成、办公文档和GUI操控等智能体的构建；搭建面向预训练和后训练的数据生产管线，涵盖复杂任务规划、长程轨迹交互和多步工具编排。任职要求：人工智能、机器学习、自然语言处理、计算机或统计数学等相关专业背景；扎实的算法研究和代码实现能力，理解大语言模型、Agent架构和强化学习，熟悉主流AI框架与分布式训练系统。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "Agent开发工程师（2027届秋招）",
+      "company": "携程",
+      "location": "上海",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/463573",
+      "description": "任职要求：本科及以上学历，计算机等相关专业；拥有扎实的编程能力，熟悉Python、Java等至少一门编程语言；熟悉LangChain、LlamaIndex、CrewAI等至少一种Agent开发框架；积极使用并探索Cursor、Claude等AI编程工具辅助开发；具备良好的沟通表达能力与逻辑思维能力；具备团队合作精神。",
+      "snippet": "任职要求：本科及以上学历，计算机等相关专业；拥有扎实的编程能力，熟悉Python、Java等至少一门编程语言；熟悉LangChain、LlamaIndex、CrewAI等至少一种Agent开发框架；积极使用并探索Cursor、Claude等AI编程工具辅助开发；具备良好的沟通表达能力与逻辑思维能力；具备团队合作精神。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "AI Infra工程师-容器方向",
+      "company": "阿里巴巴",
+      "location": "杭州",
+      "category": "MLOps / AI Infra",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/446367",
+      "description": "任职要求：计算机、软件工程等相关专业优先；有 K8s 或容器相关开源社区贡献（Kubernetes/KubeFlow/Volcano/OpenKruise等）或高性能存储/网络开发经验者加分；扎实的 Linux 底层基础，熟练掌握 Go，熟悉 Docker/containerd/CRI 原理，有 K8s Controller/Scheduler 开发经验者优先；熟悉 eBPF、perf 等性能分析工具。",
+      "snippet": "任职要求：计算机、软件工程等相关专业优先；有 K8s 或容器相关开源社区贡献（Kubernetes/KubeFlow/Volcano/OpenKruise等）或高性能存储/网络开发经验者加分；扎实的 Linux 底层基础，熟练掌握 Go，熟悉 Docker/containerd/CRI 原理，有 K8s Controller/Scheduler 开发经验者优先；熟悉 eBPF、perf 等性能分析工具。",
+      "descriptionSource": "search-snippet"
+    }
+  ]
+}
