@@ -1,0 +1,155 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-29T21:00:00Z",
+  "auMode": "主高峰",
+  "cnMode": "秋招",
+  "sources": [
+    "seek.com.au",
+    "au.prosple.com",
+    "yingjiesheng.com"
+  ],
+  "stats": {
+    "auTarget": 25,
+    "cnTarget": 20,
+    "auCandidates": 13,
+    "auLive": 4,
+    "cnCandidates": 18,
+    "cnLive": 7,
+    "total": 11,
+    "note": "AU pool reduced by cross-day dedup: Elula MLE (11-16), Macquarie Senior DE (11-23), Toyota Finance (11-28), Neospot (11-16), TikTok Trust&Safety (11-15), PM-Partners (11-13/11-15) all already posted. CN pool reduced: 华为 (many titles this month), 安克创新 (11-09/11-10) already posted. 7 CN from yingjiesheng.com 应届生站 — snippet mode."
+  },
+  "jobs": [
+    {
+      "market": "AU",
+      "title": "Data Scientist",
+      "company": "Urban Utilities",
+      "location": "Brisbane QLD",
+      "category": "Data Scientist",
+      "level": "Mid",
+      "applyUrl": "https://www.seek.com.au/job/57888088",
+      "description": "Urban Utilities' role focuses on Water Ventures analytics and reporting, and asks for a tertiary degree in data science or engineering plus Power BI skills.",
+      "snippet": "Urban Utilities' role focuses on Water Ventures analytics and reporting, and asks for a tertiary degree in data science or engineering plus Power BI skills.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Artificial Intelligence (AI) – Digital Graduate Program",
+      "company": "Queensland Government Digital",
+      "location": "Brisbane QLD",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://au.prosple.com/graduate-employers/queensland-government-digital-graduate-program/jobs-internships/artificial-intelligence-ai-digital-graduate-program-0",
+      "description": "Requires a degree in computer science, AI, machine learning or data science, and mandatory relocation to Brisbane.",
+      "snippet": "Requires a degree in computer science, AI, machine learning or data science, and mandatory relocation to Brisbane.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "2027 Graduate Program – Data Analytics / Data Science",
+      "company": "Scyne Advisory",
+      "location": "Sydney NSW",
+      "category": "Data Scientist",
+      "level": "Graduate",
+      "applyUrl": "https://au.prosple.com/graduate-employers/scyne-australia/jobs-internships/2027-graduate-program-nsw-data-analytics-data-science",
+      "description": "Covers Python, SQL, Tableau, Power BI and cloud services on AWS and Azure. It targets graduates of data science or analytics degrees and has an availability date of March 2027.",
+      "snippet": "Covers Python, SQL, Tableau, Power BI and cloud services on AWS and Azure. It targets graduates of data science or analytics degrees and has an availability date of March 2027.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Intern – Machine Learning Engineer",
+      "company": "Xero Australia",
+      "location": "Melbourne VIC",
+      "category": "ML Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://au.prosple.com/graduate-employers/xero-australia/jobs-internships/intern-machine-learning-engineer-0",
+      "description": "Aimed at students with penultimate year of study and available to work full-time for 12 months from February 2026.",
+      "snippet": "Aimed at students with penultimate year of study and available to work full-time for 12 months from February 2026.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "2027校园招聘AI研究算法工程师",
+      "company": "科大讯飞",
+      "location": "北京/上海/广州",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.yingjiesheng.com/job-008-004-539.html",
+      "description": "iFlytek (科大讯飞): AI研究算法工程师 roles in multiple directions, with work locations in Hefei, Beijing, Xi'an, Guangzhou and Shanghai. The posting is dated 2026-06-22.",
+      "snippet": "iFlytek (科大讯飞): AI研究算法工程师 roles in multiple directions, with work locations in Hefei, Beijing, Xi'an, Guangzhou and Shanghai. The posting is dated 2026-06-22.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "AI加速算法工程师",
+      "company": "海康威视",
+      "location": "杭州",
+      "category": "MLOps / AI Infra",
+      "level": "Graduate",
+      "applyUrl": "https://www.yingjiesheng.com/job-008-047-897.html",
+      "description": "Hikvision (海康威视), Hangzhou: an AI acceleration algorithm engineer role. Eligibility covers 毕业时间在2026年1月-2027年12月之间的学生.",
+      "snippet": "Hikvision (海康威视), Hangzhou: an AI acceleration algorithm engineer role. Eligibility covers 毕业时间在2026年1月-2027年12月之间的学生.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "AI算子开发工程师",
+      "company": "摩尔线程",
+      "location": "北京",
+      "category": "MLOps / AI Infra",
+      "level": "Graduate",
+      "applyUrl": "https://www.yingjiesheng.com/job-008-110-464.html",
+      "description": "Moore Threads (摩尔线程), Beijing: an AI operator development role, 计算机、自动化、人工智能、数学、物理、高性能计算等相关专业本科及以上学历.",
+      "snippet": "Moore Threads (摩尔线程), Beijing: an AI operator development role, 计算机、自动化、人工智能、数学、物理、高性能计算等相关专业本科及以上学历.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "算法/模型研发工程师",
+      "company": "小马易行",
+      "location": "北京/上海",
+      "category": "ML Engineer",
+      "level": "Mid",
+      "applyUrl": "https://www.yingjiesheng.com/job-008-040-942.html",
+      "description": "Xiaoma Yixing (小马易行), Beijing/Shanghai/Guangzhou: an engineering/algorithm/model R&D role, with applications closing 截止12月31日.",
+      "snippet": "Xiaoma Yixing (小马易行), Beijing/Shanghai/Guangzhou: an engineering/algorithm/model R&D role, with applications closing 截止12月31日.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "算法工程师/大模型研究员",
+      "company": "腾云天下",
+      "location": "北京/上海",
+      "category": "ML Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.yingjiesheng.com/job-008-098-340.html",
+      "description": "TalkingData (腾云天下), Beijing/Shanghai: an algorithm engineer or large-model researcher role for 2027 graduates.",
+      "snippet": "TalkingData (腾云天下), Beijing/Shanghai: an algorithm engineer or large-model researcher role for 2027 graduates.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "2027届X-STAR AI人才计划",
+      "company": "深信服",
+      "location": "北京/上海/深圳",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.yingjiesheng.com/job-008-020-702.html",
+      "description": "Sangfor's 2027 campus recruitment covers AI algorithm, AI infrastructure, and AI agent directions, and it accepts candidates who graduate between October 2026 and July 2027.",
+      "snippet": "Sangfor's 2027 campus recruitment covers AI algorithm, AI infrastructure, and AI agent directions, and it accepts candidates who graduate between October 2026 and July 2027.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "AI工程师",
+      "company": "北京智网数科",
+      "location": "北京",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.yingjiesheng.com/job-008-096-234.html",
+      "description": "Beijing smart-grid-related employer is hiring AI engineers, with a Beijing-origin restriction on some roles, and it requires a master's degree or higher. Its listed subject areas include artificial intelligence, computer science, and software engineering.",
+      "snippet": "Beijing smart-grid-related employer is hiring AI engineers, with a Beijing-origin restriction on some roles, and it requires a master's degree or higher. Its listed subject areas include artificial intelligence, computer science, and software engineering.",
+      "descriptionSource": "search-snippet"
+    }
+  ]
+}
