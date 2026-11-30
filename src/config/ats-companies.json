@@ -1,0 +1,24 @@
+{
+	"verifiedAt": "2026-11-30",
+	"note": "Each slug was checked with one GET against the provider's public job-board API and returned at least one Australia-located posting on that date. Remove a slug if it stops answering or no longer lists AU roles.",
+	"companies": [
+		{ "provider": "ashby", "slug": "airwallex", "company": "Airwallex" },
+		{ "provider": "ashby", "slug": "siteminder", "company": "SiteMinder" },
+		{ "provider": "ashby", "slug": "harrison.ai", "company": "Harrison.ai" },
+		{ "provider": "ashby", "slug": "relevanceai", "company": "Relevance AI" },
+		{ "provider": "ashby", "slug": "lorikeet", "company": "Lorikeet" },
+		{ "provider": "greenhouse", "slug": "anthropic", "company": "Anthropic" },
+		{ "provider": "greenhouse", "slug": "databricks", "company": "Databricks" },
+		{ "provider": "greenhouse", "slug": "stripe", "company": "Stripe" },
+		{ "provider": "greenhouse", "slug": "datadog", "company": "Datadog" },
+		{ "provider": "greenhouse", "slug": "mongodb", "company": "MongoDB" },
+		{ "provider": "greenhouse", "slug": "cultureamp", "company": "Culture Amp" },
+		{ "provider": "greenhouse", "slug": "buildkite", "company": "Buildkite" },
+		{ "provider": "greenhouse", "slug": "octopusdeploy", "company": "Octopus Deploy" },
+		{ "provider": "greenhouse", "slug": "eucalyptus", "company": "Eucalyptus" },
+		{ "provider": "lever", "slug": "deputy", "company": "Deputy" },
+		{ "provider": "lever", "slug": "mable", "company": "Mable" },
+		{ "provider": "lever", "slug": "immutable", "company": "Immutable" },
+		{ "provider": "smartrecruiters", "slug": "Canva", "company": "Canva" }
+	]
+}

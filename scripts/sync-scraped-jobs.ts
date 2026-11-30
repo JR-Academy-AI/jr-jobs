@@ -9,8 +9,12 @@
  * /admin-cms/jobs/scraped-jobs/bulk 让后端 upsert 进 Job 集合（isAutoScraped=true）。
  * Level 全档（Graduate / Junior / Mid / Senior），见 docs/prd/SCRAPED_JOBS_TAXONOMY.md。
  *
+ * 同一天如果还有 scripts/scrape-ats-jobs.ts 产出的 src/data/scraped-jobs/ats/{DATE}.json
+ * （公司公开招聘接口采集），一并同步。两份文件都可带 jobType / payText / hoursText：
+ * jobType 只收 JOB_TYPE 合法值（不合法的去掉该字段并告警），payText / hoursText 为来源原文。
+ *
  * Usage:
- *   bun run scripts/sync-scraped-jobs.ts                # sync today's file
+ *   bun run scripts/sync-scraped-jobs.ts                # sync today's file(s)
  *   bun run scripts/sync-scraped-jobs.ts <date>         # sync specific date
  *
  * Env:
@@ -37,6 +41,8 @@ if (!TOKEN) {
 console.log(`▶ token=${TOKEN.slice(0, 8)}... api=${API}`);
 
 type Level = 'Graduate' | 'Junior' | 'Mid' | 'Senior';
+// = jr-academy src/common/constants/job.ts JOB_TYPE（空字符串除外）
+type JobType = 'Full-time' | 'Part-time' | 'Casual' | 'Contract' | 'Intern';
 
 interface ScrapedJob {
 	title: string;
@@ -49,6 +55,9 @@ interface ScrapedJob {
 	applyUrl: string;
 	snippet?: string;
 	description?: string;
+	jobType?: string;
+	payText?: string; // pay exactly as written by the source/poster
+	hoursText?: string; // hours exactly as written by the source/poster
 }
 
 interface ScrapedJobsFile {
@@ -70,16 +79,16 @@ const VALID_CATEGORIES = new Set([
 	'Data Engineer'
 ]);
 const VALID_LEVELS = new Set<Level>(['Graduate', 'Junior', 'Mid', 'Senior']);
-const MAX_JOBS_PER_DAY = 50;
+const VALID_JOB_TYPES = new Set<string>(['Full-time', 'Part-time', 'Casual', 'Contract', 'Intern']);
+const MAX_JOBS_PER_DAY = 50; // daily-jobs routine file
+const MAX_ATS_JOBS_PER_DAY = 200; // public ATS collector file
 
-function validateScrapedJobsFile(file: ScrapedJobsFile, filePath: string) {
+function validateScrapedJobsFile(file: ScrapedJobsFile, filePath: string, maxJobs: number) {
 	if (!Array.isArray(file.jobs) || file.jobs.length === 0) {
 		throw new Error(`${filePath} must contain a non-empty jobs[] array`);
 	}
-	if (file.jobs.length > MAX_JOBS_PER_DAY) {
-		throw new Error(
-			`${filePath} has ${file.jobs.length} jobs (cap ${MAX_JOBS_PER_DAY}); split or trim first`
-		);
+	if (file.jobs.length > maxJobs) {
+		throw new Error(`${filePath} has ${file.jobs.length} jobs (cap ${maxJobs}); split or trim first`);
 	}
 
 	file.jobs.forEach((job, index) => {
@@ -113,6 +122,46 @@ function aestDate(): string {
 		.replace(/\//g, '-');
 }
 
+/** Only the fields the bulk endpoint accepts; an invalid jobType is dropped with a warning. */
+function toPayload(job: ScrapedJob) {
+	let jobType: JobType | undefined;
+	if (job.jobType !== undefined) {
+		if (VALID_JOB_TYPES.has(job.jobType)) {
+			jobType = job.jobType as JobType;
+		} else {
+			console.log(`  ⚠️  drop invalid jobType "${job.jobType}": ${job.title} @ ${job.company}`);
+		}
+	}
+	const payText = job.payText?.trim();
+	const hoursText = job.hoursText?.trim();
+	return {
+		title: job.title,
+		company: job.company,
+		location: job.location,
+		market: job.market,
+		category: job.category,
+		level: job.level,
+		postedAt: job.postedAt,
+		applyUrl: job.applyUrl,
+		snippet: job.snippet,
+		description: job.description,
+		...(jobType ? { jobType } : {}),
+		...(payText ? { payText } : {}),
+		...(hoursText ? { hoursText } : {})
+	};
+}
+
+/** Reads and validates one day file; null when it does not exist. */
+function loadDayFile(filePath: string, maxJobs: number): ScrapedJobsFile | null {
+	if (!fs.existsSync(filePath)) {
+		console.log(`No file at ${filePath}`);
+		return null;
+	}
+	const file = JSON.parse(fs.readFileSync(filePath, 'utf-8')) as ScrapedJobsFile;
+	validateScrapedJobsFile(file, filePath, maxJobs);
+	return file;
+}
+
 async function postJSON(endpoint: string, body: unknown): Promise<{ status: number; data: any }> {
 	const res = await fetch(`${API}${endpoint}`, {
 		method: 'POST',
@@ -134,30 +183,27 @@ async function postJSON(endpoint: string, body: unknown): Promise<{ status: numb
 
 async function main() {
 	const date = process.argv[2] || aestDate();
-	const filePath = path.resolve(ROOT, 'src/data/scraped-jobs', `${date}.json`);
+	const files = [
+		loadDayFile(path.resolve(ROOT, 'src/data/scraped-jobs', `${date}.json`), MAX_JOBS_PER_DAY),
+		loadDayFile(path.resolve(ROOT, 'src/data/scraped-jobs/ats', `${date}.json`), MAX_ATS_JOBS_PER_DAY)
+	].filter((f): f is ScrapedJobsFile => f !== null);
 
-	if (!fs.existsSync(filePath)) {
-		console.log(`No file at ${filePath}, exit 0`);
+	if (files.length === 0) {
+		console.log(`Nothing to sync for ${date}, exit 0`);
 		process.exit(0);
 	}
 
-	const raw = fs.readFileSync(filePath, 'utf-8');
-	const file = JSON.parse(raw) as ScrapedJobsFile;
-
-	if (!Array.isArray(file.jobs) || file.jobs.length === 0) {
-		console.error('::error::jobs[] is required and must contain exactly 5 items.');
-		process.exit(1);
-	}
-	validateScrapedJobsFile(file, filePath);
-
 	// Pre-filter: drop any LinkedIn URLs (defense in depth — routine should already filter)
-	const cleanJobs = file.jobs.filter(j => {
-		if (!j.applyUrl || j.applyUrl.includes('linkedin.com')) {
-			console.log(`  ⏭️  skip (LinkedIn or no url): ${j.title} @ ${j.company}`);
-			return false;
-		}
-		return true;
-	});
+	const cleanJobs = files
+		.flatMap(f => f.jobs)
+		.filter(j => {
+			if (!j.applyUrl || j.applyUrl.includes('linkedin.com')) {
+				console.log(`  ⏭️  skip (LinkedIn or no url): ${j.title} @ ${j.company}`);
+				return false;
+			}
+			return true;
+		})
+		.map(toPayload);
 
 	console.log(`▶ Syncing ${cleanJobs.length} jobs from ${date} to ${API}`);
 
@@ -174,7 +220,7 @@ async function main() {
 		console.log(`  chunk ${i / CHUNK + 1}: ${batch.length} jobs`);
 
 		const resp = await postJSON('/admin-cms/jobs/scraped-jobs/bulk', {
-			date: file.date,
+			date,
 			jobs: batch,
 			supersedeOlder: i === 0 // only on first chunk
 		});
