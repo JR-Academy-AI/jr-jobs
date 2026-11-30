@@ -37,8 +37,10 @@ GitHub Actions: scraped-jobs-sync.yml
 | category / level | 是 | 7 类 / 4 档，见上 |
 | postedAt / snippet / description | 否 | |
 | jobType | 否 | 只收 `Full-time` / `Part-time` / `Casual` / `Contract` / `Intern`（= jr-academy `JOB_TYPE`）。来源没写就不填；不合法的值同步时去掉该字段并告警 |
-| payText | 否 | 报酬**原文**（如 `$45 per hour`、`$150K - $250K`），来源没写就不填，绝不估算 |
-| hoursText | 否 | 工时**原文**（如 `20 hours per week`、`0.6 FTE`），来源没写就不填 |
+| payText | 否 | 报酬**原文**（如 `$45 per hour`、`$150K - $250K`），来源没写就不填，绝不估算；超过 200 字（后端上限）同步时去掉并告警，不截断 |
+| hoursText | 否 | 工时**原文**（如 `20 hours per week`、`0.6 FTE`），来源没写就不填；同样 200 字上限 |
+
+routine 文件任一行不合格整次同步失败（原行为）；ATS 文件只跳过不合格的行并告警，整份不可用（如超过 200 条）时跳过该文件，routine 文件照常同步。
 
 后端用 jobType 给 `/jobs/feed` 打标签（全职／兼职／Casual／合同／实习）；没有 jobType 的岗位按全职展示。
 
@@ -54,7 +56,9 @@ GitHub Actions: scraped-jobs-sync.yml
 | SmartRecruiters | `api.smartrecruiters.com/v1/companies/{slug}/postings?country=au` | `typeOfEmployment` | 列表接口不带薪资 |
 
 - 只留澳洲岗位，且标题命中 7 类 taxonomy（英文关键词分类，思路同 `scrape-soe-jobs.ts`）；同公司同标题多城市只收一条（后端按 company+title upsert）。
-- 来源没有工作类型字段时，只认标题里写明的类型（如 `(12 month FTC)` → Contract）；都没有就不填 jobType。
+- 来源没有工作类型字段时，只认标题里明确的用工说法（如 `(Contract)`、`12 month contract`、`(12 month FTC)`、`Fixed-Term` → Contract）；`Smart Contract Engineer` 这类标题不算。都没有就不填 jobType。
+- 没有地点的岗位不收（同步要求 location）；Greenhouse 岗位没有 `first_published` 时不收（`updated_at` 随编辑变化，不是发布日期）。
+- 每天最多输出 200 条（与同步上限一致），超出时保留发布日期最新的。
 - 发布时间早于后端保留期（Graduate 60 天、其他 14 天）的不收——同步后会被后端立即清掉。
 - 合规：只读公开免登录接口，每公司每天一次列表请求（Greenhouse 命中岗位另各一次详情请求取薪资），请求间隔 ≥ 1 秒，`sourcePlatform` 标来源，applyUrl 指向官方原页，不绕登录、签名或反爬。
 - 公司 slug 均已于 `verifiedAt` 当天用一次 GET 核实有澳洲岗位。新增公司先手动 GET 一次确认有澳洲岗位再加；slug 失效时脚本告警跳过，不影响其他公司。

@@ -11,7 +11,9 @@
  *
  * 同一天如果还有 scripts/scrape-ats-jobs.ts 产出的 src/data/scraped-jobs/ats/{DATE}.json
  * （公司公开招聘接口采集），一并同步。两份文件都可带 jobType / payText / hoursText：
- * jobType 只收 JOB_TYPE 合法值（不合法的去掉该字段并告警），payText / hoursText 为来源原文。
+ * jobType 只收 JOB_TYPE 合法值（不合法的去掉该字段并告警），payText / hoursText 为来源原文，
+ * 超过后端 200 字上限时去掉该字段并告警（不截断）。ATS 文件里的坏行只跳过并告警，
+ * ATS 文件整体不可用时跳过它，不影响 routine 文件同步。
  *
  * Usage:
  *   bun run scripts/sync-scraped-jobs.ts                # sync today's file(s)
@@ -82,8 +84,31 @@ const VALID_LEVELS = new Set<Level>(['Graduate', 'Junior', 'Mid', 'Senior']);
 const VALID_JOB_TYPES = new Set<string>(['Full-time', 'Part-time', 'Casual', 'Contract', 'Intern']);
 const MAX_JOBS_PER_DAY = 50; // daily-jobs routine file
 const MAX_ATS_JOBS_PER_DAY = 200; // public ATS collector file
+// = jr-academy admin-jobs.controller.ts bulk endpoint MAX_SOURCE_TEXT: a longer payText /
+// hoursText makes the backend reject the whole chunk with 400, so drop the field here.
+// Never truncate — a cut-off pay figure is no longer the text as written.
+const MAX_SOURCE_TEXT = 200;
 
-function validateScrapedJobsFile(file: ScrapedJobsFile, filePath: string, maxJobs: number) {
+/** Why one job cannot be synced; null when it is valid. */
+function jobProblem(job: ScrapedJob): string | null {
+	if (!job.title || !job.company || !job.location || !job.applyUrl) {
+		return 'requires title, company, location, applyUrl';
+	}
+	if (!job.market || !VALID_MARKETS.has(job.market)) return `invalid market "${job.market}"`;
+	if (!job.category || !VALID_CATEGORIES.has(job.category)) return `invalid category "${job.category}"`;
+	if (!job.level || !VALID_LEVELS.has(job.level)) {
+		return `invalid level "${job.level}" (must be Graduate/Junior/Mid/Senior)`;
+	}
+	if (job.applyUrl.includes('linkedin.com')) return 'LinkedIn URL forbidden';
+	return null;
+}
+
+/**
+ * Routine file (strict): any bad row stops the sync, as before.
+ * ATS file (lenient): bad rows are skipped with a warning so one collector row
+ * never blocks the routine file; a file-level problem skips the ATS file only.
+ */
+function validateScrapedJobsFile(file: ScrapedJobsFile, filePath: string, maxJobs: number, strict: boolean) {
 	if (!Array.isArray(file.jobs) || file.jobs.length === 0) {
 		throw new Error(`${filePath} must contain a non-empty jobs[] array`);
 	}
@@ -91,24 +116,17 @@ function validateScrapedJobsFile(file: ScrapedJobsFile, filePath: string, maxJob
 		throw new Error(`${filePath} has ${file.jobs.length} jobs (cap ${maxJobs}); split or trim first`);
 	}
 
+	const valid: ScrapedJob[] = [];
 	file.jobs.forEach((job, index) => {
-		const label = `jobs[${index}]`;
-		if (!job.title || !job.company || !job.location || !job.applyUrl) {
-			throw new Error(`${label} requires title, company, location, applyUrl`);
+		const problem = jobProblem(job);
+		if (!problem) {
+			valid.push(job);
+			return;
 		}
-		if (!job.market || !VALID_MARKETS.has(job.market)) {
-			throw new Error(`${label} invalid market "${job.market}"`);
-		}
-		if (!job.category || !VALID_CATEGORIES.has(job.category)) {
-			throw new Error(`${label} invalid category "${job.category}"`);
-		}
-		if (!job.level || !VALID_LEVELS.has(job.level)) {
-			throw new Error(`${label} invalid level "${job.level}" (must be Graduate/Junior/Mid/Senior)`);
-		}
-		if (job.applyUrl.includes('linkedin.com')) {
-			throw new Error(`${label} LinkedIn URL forbidden`);
-		}
+		if (strict) throw new Error(`jobs[${index}] ${problem}`);
+		console.log(`  ⚠️  skip ${path.relative(ROOT, filePath)} jobs[${index}] (${problem}): ${job.title} @ ${job.company}`);
 	});
+	file.jobs = valid;
 }
 
 function aestDate(): string {
@@ -122,7 +140,18 @@ function aestDate(): string {
 		.replace(/\//g, '-');
 }
 
-/** Only the fields the bulk endpoint accepts; an invalid jobType is dropped with a warning. */
+/** Source text within the backend limit; over-long text is dropped (not cut) with a warning. */
+function sourceText(field: 'payText' | 'hoursText', value: string | undefined, job: ScrapedJob): string | undefined {
+	const text = value?.trim();
+	if (!text) return undefined;
+	if (text.length > MAX_SOURCE_TEXT) {
+		console.log(`  ⚠️  drop ${field} (${text.length} chars > ${MAX_SOURCE_TEXT}): ${job.title} @ ${job.company}`);
+		return undefined;
+	}
+	return text;
+}
+
+/** Only the fields the bulk endpoint accepts; an invalid jobType or over-long text is dropped with a warning. */
 function toPayload(job: ScrapedJob) {
 	let jobType: JobType | undefined;
 	if (job.jobType !== undefined) {
@@ -132,8 +161,8 @@ function toPayload(job: ScrapedJob) {
 			console.log(`  ⚠️  drop invalid jobType "${job.jobType}": ${job.title} @ ${job.company}`);
 		}
 	}
-	const payText = job.payText?.trim();
-	const hoursText = job.hoursText?.trim();
+	const payText = sourceText('payText', job.payText, job);
+	const hoursText = sourceText('hoursText', job.hoursText, job);
 	return {
 		title: job.title,
 		company: job.company,
@@ -152,14 +181,24 @@ function toPayload(job: ScrapedJob) {
 }
 
 /** Reads and validates one day file; null when it does not exist. */
-function loadDayFile(filePath: string, maxJobs: number): ScrapedJobsFile | null {
+function loadDayFile(filePath: string, maxJobs: number, strict: boolean): ScrapedJobsFile | null {
 	if (!fs.existsSync(filePath)) {
 		console.log(`No file at ${filePath}`);
 		return null;
 	}
 	const file = JSON.parse(fs.readFileSync(filePath, 'utf-8')) as ScrapedJobsFile;
-	validateScrapedJobsFile(file, filePath, maxJobs);
+	validateScrapedJobsFile(file, filePath, maxJobs, strict);
 	return file;
+}
+
+/** The ATS file is optional extra data: if it cannot be used at all, sync the routine file without it. */
+function loadAtsDayFile(filePath: string): ScrapedJobsFile | null {
+	try {
+		return loadDayFile(filePath, MAX_ATS_JOBS_PER_DAY, false);
+	} catch (err) {
+		console.log(`::warning::skip ATS file ${filePath}: ${String(err).slice(0, 300)}`);
+		return null;
+	}
 }
 
 async function postJSON(endpoint: string, body: unknown): Promise<{ status: number; data: any }> {
@@ -184,9 +223,9 @@ async function postJSON(endpoint: string, body: unknown): Promise<{ status: numb
 async function main() {
 	const date = process.argv[2] || aestDate();
 	const files = [
-		loadDayFile(path.resolve(ROOT, 'src/data/scraped-jobs', `${date}.json`), MAX_JOBS_PER_DAY),
-		loadDayFile(path.resolve(ROOT, 'src/data/scraped-jobs/ats', `${date}.json`), MAX_ATS_JOBS_PER_DAY)
-	].filter((f): f is ScrapedJobsFile => f !== null);
+		loadDayFile(path.resolve(ROOT, 'src/data/scraped-jobs', `${date}.json`), MAX_JOBS_PER_DAY, true),
+		loadAtsDayFile(path.resolve(ROOT, 'src/data/scraped-jobs/ats', `${date}.json`))
+	].filter((f): f is ScrapedJobsFile => f !== null && f.jobs.length > 0);
 
 	if (files.length === 0) {
 		console.log(`Nothing to sync for ${date}, exit 0`);

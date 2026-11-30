@@ -10,7 +10,7 @@
  *   - SmartRecruiters: GET api.smartrecruiters.com/v1/companies/{slug}/postings?country=au (typeOfEmployment)
  *
  * 只保留澳洲岗位，且只留 scraped-jobs 7 类 taxonomy（复用 scrape-soe-jobs.ts 的关键词分类思路）。
- * jobType 只取自来源的工作类型字段（缺失时才看标题里写明的 Contract / Intern 等）；
+ * jobType 只取自来源的工作类型字段（缺失时才看标题里明确的用工说法，如 "(Contract)"、"12 month contract"、"FTC"）；
  * payText / hoursText 只在来源写明时保留，绝不估算。applyUrl 指向官方原岗位页。
  * 公司列表：src/config/ats-companies.json（每个 slug 已用一次低频 GET 核实有澳洲岗位）。
  *
@@ -33,6 +33,8 @@ const USER_AGENT = 'jr-jobs-ats-collector/1.0 (public job-board API, daily)';
 // 与后端 /admin-cms/jobs/scraped-jobs/bulk 的保留期一致：Graduate 60 天，其他 14 天。
 // 更早发布的岗位一同步就会被后端清掉，所以不收。
 const MAX_AGE_DAYS = { Graduate: 60, other: 14 };
+// = sync-scraped-jobs.ts MAX_ATS_JOBS_PER_DAY：超过它 sync 会跳过整份 ATS 文件，所以这里先按发布日期取最新的。
+const MAX_ATS_JOBS_PER_DAY = 200;
 
 type Provider = 'lever' | 'greenhouse' | 'ashby' | 'smartrecruiters';
 type Level = 'Graduate' | 'Junior' | 'Mid' | 'Senior';
@@ -114,6 +116,25 @@ function classifyLevel(title: string, jobType?: JobType): Level {
 	if (/\b(senior|sr\.?|staff|principal|lead|head|director|manager|vp|chief|architect)\b/i.test(title)) return 'Senior';
 	if (/\b(junior|jr\.?|associate|entry)\b/i.test(title)) return 'Junior';
 	return 'Mid';
+}
+
+/**
+ * Work type stated in a job title. Titles are not a work-type field, so only explicit
+ * employment phrases count: "Smart Contract Engineer" or "Casual Games" must not become a type.
+ */
+export function jobTypeFromTitle(title: string): JobType | undefined {
+	if (/\b(intern|internship)\b/i.test(title)) return 'Intern';
+	if (/\bpart[\s-]?time\b/i.test(title)) return 'Part-time';
+	if (/\(\s*casual\s*\)|\bcasual (role|position)\b/i.test(title)) return 'Casual';
+	if (
+		/\(\s*(contract|contractor|temp|temporary)\s*\)|\bcontract (role|position)\b|\b\d+[\s-]?(month|mth|week)s?\s+(fixed[\s-]?term\s+)?contract\b|\bfixed[\s-]?term\b|\bmax(imum)?[\s-]term\b|\bFTC\b|\bcontractor\b/i.test(
+			title
+		)
+	) {
+		return 'Contract';
+	}
+	if (/\b(full[\s-]?time|permanent)\b/i.test(title)) return 'Full-time';
+	return undefined;
 }
 
 /** Maps a board's verbatim work-type text to JOB_TYPE; undefined when the text names no type. */
@@ -213,7 +234,12 @@ const GH_WORK_TYPE_FIELD = /\b(employment|job|work|worker|contract) type\b|\bcom
 
 async function fetchGreenhouse(slug: string): Promise<RawPosting[]> {
 	const data = await getJson(`https://boards-api.greenhouse.io/v1/boards/${encodeURIComponent(slug)}/jobs?content=true`);
-	const jobs: any[] = data.jobs;
+	const all: any[] = data.jobs;
+	// updated_at moves on any edit, so it is not a posting date: without first_published the job is skipped.
+	const jobs = all.filter(j => j.first_published);
+	if (jobs.length < all.length) {
+		console.log(`  ⚠️  greenhouse/${slug}: skip ${all.length - jobs.length} postings with no first_published date`);
+	}
 	return jobs.map(j => {
 		const offices: string[] = (j.offices ?? []).map((o: any) => String(o.name ?? ''));
 		const location = String(j.location?.name ?? '').trim();
@@ -224,8 +250,7 @@ async function fetchGreenhouse(slug: string): Promise<RawPosting[]> {
 			title: String(j.title ?? '').trim(),
 			location,
 			isAu: AU_RE.test(location) || offices.some(o => AU_RE.test(o)),
-			// third-party: older Greenhouse boards omit first_published; updated_at is the board's own date then
-			postedAt: isoDate(j.first_published ?? j.updated_at),
+			postedAt: isoDate(j.first_published),
 			applyUrl: String(j.absolute_url),
 			description: stripHtml(String(j.content ?? '')),
 			workTypeText: workTypeMeta ? String(workTypeMeta.value) : undefined,
@@ -322,8 +347,8 @@ function resolveJobType(provider: Provider, p: RawPosting): JobType | undefined 
 		const structured = provider === 'ashby' ? ASHBY_TYPE[p.workTypeText] : jobTypeFromText(p.workTypeText);
 		if (structured) return structured;
 	}
-	// 来源没有工作类型字段时，只认标题里写明的类型（如 "(12 month FTC)"、"Intern"）
-	return jobTypeFromText(p.title);
+	// 来源没有工作类型字段时，只认标题里明确的用工说法（如 "(12 month FTC)"、"(Contract)"、"Intern"）
+	return jobTypeFromTitle(p.title);
 }
 
 function isFresh(postedAt: string, level: Level, today: string): boolean {
@@ -348,6 +373,7 @@ async function main() {
 	const jobs: AtsJob[] = [];
 	const seen = new Set<string>();
 	let staleDropped = 0;
+	let noLocationDropped = 0;
 
 	for (const c of config.companies) {
 		let postings: RawPosting[];
@@ -365,6 +391,11 @@ async function main() {
 			if (!p.isAu || !p.title) continue;
 			const category = classifyCategory(p.title);
 			if (!category) continue;
+			// sync requires a location; a board that marks the job AU by country or office alone may give none
+			if (!p.location) {
+				noLocationDropped++;
+				continue;
+			}
 			const jobType = resolveJobType(c.provider, p);
 			const level = classifyLevel(p.title, jobType);
 			if (!isFresh(p.postedAt, level, date)) {
@@ -410,6 +441,11 @@ async function main() {
 		console.log(`  ${c.provider}/${c.slug}: ${postings.length} postings → ${kept} AU IT/AI/Data`);
 	}
 
+	// newest first, then cap to what sync accepts
+	jobs.sort((a, b) => b.postedAt.localeCompare(a.postedAt));
+	const capDropped = Math.max(0, jobs.length - MAX_ATS_JOBS_PER_DAY);
+	jobs.splice(MAX_ATS_JOBS_PER_DAY);
+
 	const file = {
 		date,
 		generatedAt: new Date().toISOString(),
@@ -420,7 +456,10 @@ async function main() {
 	fs.mkdirSync(outDir, { recursive: true });
 	const fp = path.join(outDir, `${date}.json`);
 	fs.writeFileSync(fp, JSON.stringify(file, null, 2));
-	console.log(`✅ ${jobs.length} jobs → ${fp} (dropped ${staleDropped} older than the backend retention window)`);
+	console.log(
+		`✅ ${jobs.length} jobs → ${fp} (dropped ${staleDropped} older than the backend retention window, ` +
+			`${noLocationDropped} with no location, ${capDropped} over the ${MAX_ATS_JOBS_PER_DAY}-job cap)`
+	);
 
 	const count = (pick: (j: AtsJob) => string) =>
 		jobs.reduce<Record<string, number>>((acc, j) => ({ ...acc, [pick(j)]: (acc[pick(j)] ?? 0) + 1 }), {});
@@ -430,7 +469,9 @@ async function main() {
 	console.log('  with payText:', jobs.filter(j => j.payText).length, ' with hoursText:', jobs.filter(j => j.hoursText).length);
 }
 
-main().catch(e => {
-	console.error(e);
-	process.exit(1);
-});
+if (import.meta.main) {
+	main().catch(e => {
+		console.error(e);
+		process.exit(1);
+	});
+}
