@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T08:30:00+11:00",
+  "auMode": "过渡",
+  "cnMode": "淡季",
+  "sources": [
+    "lifeatcanva.com",
+    "atlassian.com",
+    "au.gradconnection.com",
+    "au.prosple.com",
+    "nowcoder.com"
+  ],
+  "stats": {
+    "auCandidates": 42,
+    "auLive": 6,
+    "cnCandidates": 28,
+    "cnLive": 5
+  },
+  "jobs": [
+    {
+      "market": "AU",
+      "title": "Senior Data Scientist, Design Experience Growth",
+      "company": "Canva",
+      "location": "Sydney, NSW",
+      "category": "Data Scientist",
+      "level": "Senior",
+      "applyUrl": "https://www.lifeatcanva.com/en/jobs/6000000001182493/senior-data-scientist-design-experience-growth/",
+      "description": "supports the design features team by checking that experiments are instrumented before launch and owning the analysis afterward. Candidates need advanced SQL and experience with warehouses such as Snowflake, Redshift, or BigQuery Experiment Support: Partner with product and engineering to ensure experiments are instrumented correctly before launch.",
+      "snippet": "supports the design features team by checking that experiments are instrumented before launch and owning the analysis afterward. Candidates need advanced SQL and experience with warehouses such as Snowflake, Redshift, or BigQuery Experiment Support: Partner with product and engineering to ensure experiments are instrumented correctly before launch.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Senior Data Scientist, Video (12-month contract)",
+      "company": "Canva",
+      "location": "Sydney, NSW",
+      "category": "Data Scientist",
+      "level": "Senior",
+      "applyUrl": "https://www.lifeatcanva.com/en/jobs/6000000001291862/senior-data-scientist-video-12-month-contract/",
+      "description": "focuses on testing UX changes through experiments and tracking performance and adoption dashboards. It favours candidates with experience at a tech company that builds customer-facing products You have experience in a tech company that builds customer-facing web or mobile products.",
+      "snippet": "focuses on testing UX changes through experiments and tracking performance and adoption dashboards. It favours candidates with experience at a tech company that builds customer-facing products You have experience in a tech company that builds customer-facing web or mobile products.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Machine Learning Intern 2026 Summer Australia",
+      "company": "Atlassian",
+      "location": "Sydney, NSW",
+      "category": "ML Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.atlassian.com/company/careers/details/23865",
+      "description": "paid 12-week full-time internship running from November 2026 to February 2027. Eligibility is limited to Australian and New Zealand citizens and Australian permanent residents. Interns report to a manager in the Core Machine Learning team within the Analytics group. Work includes building predictive models for product and growth problems and deploying them in cross-functional projects. The listing asks for software experience in Python, Scala, or Spark, with SQL as a bonus. It also looks for coursework or projects in model development and experience with experimentation, feature engineering, and data pipelines.",
+      "snippet": "paid 12-week full-time internship running from November 2026 to February 2027. Eligibility is limited to Australian and New Zealand citizens and Australian permanent residents. Interns report to a manager in the Core Machine Learning team within the Analytics group. Work includes building predictive models for product and growth problems and deploying them in cross-functional projects. The listing asks for software experience in Python, Scala, or Spark, with SQL as a bonus. It also looks for coursework or projects in model development and experience with experimentation, feature engineering, and data pipelines.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Data Engineer Intern 2026 Summer Australia",
+      "company": "Atlassian",
+      "location": "Sydney, NSW",
+      "category": "Data Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.atlassian.com/company/careers/details/23868",
+      "description": "12-week paid internship running from November 2026 to February 2027. It is open only to Australian and New Zealand citizens and permanent residents, and requires current enrolment in a technical degree. Data Engineering is a multi-faceted role, where you can have focused or broad set of responsibilities. The work covers defining metrics, ingesting data, modelling data, transforming it, and ensuring quality and governance. Candidates need a STEM degree, Python, and SQL.",
+      "snippet": "12-week paid internship running from November 2026 to February 2027. It is open only to Australian and New Zealand citizens and permanent residents, and requires current enrolment in a technical degree. Data Engineering is a multi-faceted role, where you can have focused or broad set of responsibilities. The work covers defining metrics, ingesting data, modelling data, transforming it, and ensuring quality and governance. Candidates need a STEM degree, Python, and SQL.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Data Scientist 2026 Graduate",
+      "company": "Atlassian",
+      "location": "Sydney, NSW",
+      "category": "Data Scientist",
+      "level": "Graduate",
+      "applyUrl": "https://au.gradconnection.com/employers/atlassian/jobs/atlassian-data-scientist-2026-graduate-australia-new-zealand/",
+      "description": "measures the impact of product strategy through experiments and launch analysis. It requires a quantitative degree and experience with SQL, R, or Python. As part of Atlassian's Analytics & Data Science team you will measure the impact of our product strategy by designing and analysing experiments and product launches.",
+      "snippet": "measures the impact of product strategy through experiments and launch analysis. It requires a quantitative degree and experience with SQL, R, or Python. As part of Atlassian's Analytics & Data Science team you will measure the impact of our product strategy by designing and analysing experiments and product launches.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Summer Intern Program Technology & AI Engineering",
+      "company": "Commonwealth Bank",
+      "location": "Sydney, NSW",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://au.prosple.com/graduate-employers/commonwealth-bank/jobs-internships/summer-intern-program-technology-engineering",
+      "description": "10-week paid internship running from 23 November 2026 – 29 January 2027. Applications were open 12 August to 8 September 2026. The Technology options include Engineering (Sydney, Melbourne, Perth and Adelaide) and Data Science & AI (Sydney and Melbourne). Data Science & AI stream: Interns strengthen their technical skills with SQL, Python, AWS, and Teradata, and explore AI-powered data work.",
+      "snippet": "10-week paid internship running from 23 November 2026 – 29 January 2027. Applications were open 12 August to 8 September 2026. The Technology options include Engineering (Sydney, Melbourne, Perth and Adelaide) and Data Science & AI (Sydney and Melbourne). Data Science & AI stream: Interns strengthen their technical skills with SQL, Python, AWS, and Teradata, and explore AI-powered data work.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "【北斗】大模型算法工程师（校招/实习）",
+      "company": "美团",
+      "location": "北京",
+      "category": "ML Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/395936",
+      "description": "地点北京，面向2026届毕业生，要求硕士及以上学历。岗位方向包括大模型智能体Agent、深度搜索、多模态基础模型，以及大模型分布式后训练和推理加速等。任职要求中提到在Query理解、召回、相关性、排序、智能交互等方面有深入实践，具备大模型相关经验者优先。该页面还提到近8亿用户、亿级的日订单量等业务背景。",
+      "snippet": "地点北京，面向2026届毕业生，要求硕士及以上学历。岗位方向包括大模型智能体Agent、深度搜索、多模态基础模型，以及大模型分布式后训练和推理加速等。任职要求中提到在Query理解、召回、相关性、排序、智能交互等方面有深入实践，具备大模型相关经验者优先。该页面还提到近8亿用户、亿级的日订单量等业务背景。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "数据科学工程师-飞书（春招）",
+      "company": "字节跳动",
+      "location": "北京",
+      "category": "Data Scientist",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/82394",
+      "description": "工作内容包括深度参与飞书的数据分析和数据挖掘,探索统计与机器学习方法并落地到业务,负责A/B实验机制设计与效果评估。任职方面,有统计学、运筹学、应用数学或计算机等理工背景优先,要求了解SQL和Python或R等工具。地点列出北京、上海等多城市。",
+      "snippet": "工作内容包括深度参与飞书的数据分析和数据挖掘,探索统计与机器学习方法并落地到业务,负责A/B实验机制设计与效果评估。任职方面,有统计学、运筹学、应用数学或计算机等理工背景优先,要求了解SQL和Python或R等工具。地点列出北京、上海等多城市。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "软件开发工程师-数据开发方向（实习）",
+      "company": "美团",
+      "location": "北京",
+      "category": "Data Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/324701",
+      "description": "该职位分数据科学开发方向与大数据开发方向。数据科学方向偏统计学、应用数学或因果推断背景,并看重统计学顶级期刊或会议论文和A/B实验设计经验;大数据方向则侧重数据仓库建设、数据工具链研发和SQL能力。工作地点包括北京、上海等城市。",
+      "snippet": "该职位分数据科学开发方向与大数据开发方向。数据科学方向偏统计学、应用数学或因果推断背景,并看重统计学顶级期刊或会议论文和A/B实验设计经验;大数据方向则侧重数据仓库建设、数据工具链研发和SQL能力。工作地点包括北京、上海等城市。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "AI数据工程师（2026届校招）",
+      "company": "华为云",
+      "location": "上海",
+      "category": "Data Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/420551",
+      "description": "2026届,上海等地。职责包括数据清洗标注、数据集构建,要求熟悉Spark、Flink,以及熟练使用SQL和Python。负责数据采集、清洗、标注、增强等数据处理,并支持多源异构数据的融合与标准化。",
+      "snippet": "2026届,上海等地。职责包括数据清洗标注、数据集构建,要求熟悉Spark、Flink,以及熟练使用SQL和Python。负责数据采集、清洗、标注、增强等数据处理,并支持多源异构数据的融合与标准化。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "算法工程师-LLM强化学习（社招）",
+      "company": "京东",
+      "location": "北京",
+      "category": "ML Engineer",
+      "level": "Mid",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/370184",
+      "description": "职责涉及智能问答、RAG和Agent等（负责大模型的工业应用与算法落地）。要求包括熟悉PPO、DQN等强化学习算法，以及TensorFlow或PyTorch（在任职要求中提到RLHF和分布式强化学习经验者优先）。",
+      "snippet": "职责涉及智能问答、RAG和Agent等（负责大模型的工业应用与算法落地）。要求包括熟悉PPO、DQN等强化学习算法，以及TensorFlow或PyTorch（在任职要求中提到RLHF和分布式强化学习经验者优先）。",
+      "descriptionSource": "search-snippet"
+    }
+  ]
+}
