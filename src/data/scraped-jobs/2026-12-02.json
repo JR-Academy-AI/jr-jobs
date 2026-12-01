@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T07:30:00+11:00",
+  "auMode": "过渡",
+  "cnMode": "淡季",
+  "sources": [
+    "seek.com.au",
+    "careers.minterellison.com",
+    "nowcoder.com"
+  ],
+  "stats": {
+    "auCandidates": 37,
+    "auLive": 2,
+    "cnCandidates": 26,
+    "cnLive": 7
+  },
+  "jobs": [
+    {
+      "market": "AU",
+      "title": "Senior Data Engineer",
+      "company": "Flybuys",
+      "location": "Melbourne, VIC",
+      "category": "Data Engineer",
+      "level": "Senior",
+      "applyUrl": "https://www.seek.com.au/job/58965873",
+      "description": "Flybuys is advertising a Senior Data Engineer role Melbourne VIC. It focuses on Snowflake data models and calls for AWS and Python experience. Tertiary qualification in Information Technology and/or Computer Science, or equivalent industry experience. Relevant experience in data management technologies such as Snowflake, Oracle and Postgres is an advantage. Working knowledge of cloud platform services, preferably Amazon Web Services (AWS). 3+ years of experience in ETL/ELT, with data modelling, business intelligence and/or data warehousing knowledge highly regarded. Hands-on SQL and Python (or similar scripting) is also expected.",
+      "snippet": "Flybuys is advertising a Senior Data Engineer role Melbourne VIC. It focuses on Snowflake data models and calls for AWS and Python experience. Tertiary qualification in Information Technology and/or Computer Science, or equivalent industry experience. Relevant experience in data management technologies such as Snowflake, Oracle and Postgres is an advantage. Working knowledge of cloud platform services, preferably Amazon Web Services (AWS). 3+ years of experience in ETL/ELT, with data modelling, business intelligence and/or data warehousing knowledge highly regarded. Hands-on SQL and Python (or similar scripting) is also expected.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Lead AI Engineer, Agentic Systems",
+      "company": "MinterEllison",
+      "location": "Sydney, NSW",
+      "category": "AI Engineer",
+      "level": "Senior",
+      "applyUrl": "https://careers.minterellison.com/go/All-vacancies/5256810/",
+      "description": "The Lead AI Engineer, Agentic Systems role at MinterEllison is based in Sydney NSW. The role builds agentic systems for legal work, including due diligence and regulatory reasoning. Day-to-day responsibilities cover multi-agent orchestration, MCP servers, evaluation harnesses, OpenTelemetry tracing, Bayesian modelling and AWS deployment. The must-haves include production experience with LLM agent frameworks and tool-calling, strong Python, enough React and TypeScript for expert-facing interfaces, and production AWS experience with regulated data.",
+      "snippet": "The Lead AI Engineer, Agentic Systems role at MinterEllison is based in Sydney NSW. The role builds agentic systems for legal work, including due diligence and regulatory reasoning. Day-to-day responsibilities cover multi-agent orchestration, MCP servers, evaluation harnesses, OpenTelemetry tracing, Bayesian modelling and AWS deployment. The must-haves include production experience with LLM agent frameworks and tool-calling, strong Python, enough React and TypeScript for expert-facing interfaces, and production AWS experience with regulated data.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "AI算法工程师（2027届校招）",
+      "company": "广联达",
+      "location": "上海/北京/西安",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/466404",
+      "description": "参与核心AI算法模型的研究、训练与迭代，方向覆盖CV、NLP、LLM、VLM和强化学习。工作还包括模型全流程优化（数据、预训练、微调、量化压缩、推理加速），跟进前沿论文与开源模型并输出调研文档，并与产品、开发、测试团队配合完成部署上线。任职要求：2027届毕业生，硕士及以上学历，专业为计算机、人工智能、软件工程、电子信息、数学或统计学等。扎实的深度学习、机器学习和数学基础。熟练使用Python，熟悉PyTorch或TensorFlow之一。熟悉LLM/VLM，了解预训练、微调、强化学习、RAG、Agent等技术。",
+      "snippet": "参与核心AI算法模型的研究、训练与迭代，方向覆盖CV、NLP、LLM、VLM和强化学习。工作还包括模型全流程优化（数据、预训练、微调、量化压缩、推理加速），跟进前沿论文与开源模型并输出调研文档，并与产品、开发、测试团队配合完成部署上线。任职要求：2027届毕业生，硕士及以上学历，专业为计算机、人工智能、软件工程、电子信息、数学或统计学等。扎实的深度学习、机器学习和数学基础。熟练使用Python，熟悉PyTorch或TensorFlow之一。熟悉LLM/VLM，了解预训练、微调、强化学习、RAG、Agent等技术。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "多模态大模型算法工程师",
+      "company": "快手",
+      "location": "北京",
+      "category": "ML Engineer",
+      "level": "Mid",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/23511",
+      "description": "岗位要求包括深度学习、机器学习、计算机视觉等领域的在读硕士或博士,有多模态、大模型相关研究或实践经验,熟练使用Python和至少一种深度学习框架。职责方面,包括图像/视频-语言多模态大模型的预训练相关算法研究,以及SFT模型的训练、评测和部署。",
+      "snippet": "岗位要求包括深度学习、机器学习、计算机视觉等领域的在读硕士或博士,有多模态、大模型相关研究或实践经验,熟练使用Python和至少一种深度学习框架。职责方面,包括图像/视频-语言多模态大模型的预训练相关算法研究,以及SFT模型的训练、评测和部署。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "混元大模型数据科学研究员",
+      "company": "腾讯",
+      "location": "北京/深圳",
+      "category": "Data Scientist",
+      "level": "Mid",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/347040",
+      "description": "岗位方向是开发、优化和评估以LLM为主的大模型,并探索应用边界,做原型开发,包括提示词工程和简单前后端开发等。职责涉及大模型数据科学的设计与实现,包括数据预处理、数据打分、数据集设计、数据准入模型、数据飞轮和数据合成等环节。任职要求:计算机、人工智能或数学等相关专业的本科及以上学历（优先）;扎实的深度学习基础和大模型研发经验,有顶会论文或scaling law实践者优先;以及团队协作与沟通能力。",
+      "snippet": "岗位方向是开发、优化和评估以LLM为主的大模型,并探索应用边界,做原型开发,包括提示词工程和简单前后端开发等。职责涉及大模型数据科学的设计与实现,包括数据预处理、数据打分、数据集设计、数据准入模型、数据飞轮和数据合成等环节。任职要求:计算机、人工智能或数学等相关专业的本科及以上学历（优先）;扎实的深度学习基础和大模型研发经验,有顶会论文或scaling law实践者优先;以及团队协作与沟通能力。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "大模型算法工程师-Commercial AI",
+      "company": "字节跳动",
+      "location": "北京",
+      "category": "AI Engineer",
+      "level": "Senior",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/380465",
+      "description": "偏商业化方向。职责涉及广告行业收入目标、投放机制与模型协同，还包括LLM行业推荐、uplift建模、calibration和竞价等方向。要求包括扎实的编程与算法能力、熟悉Python或C++，有广告竞价经验者优先。",
+      "snippet": "偏商业化方向。职责涉及广告行业收入目标、投放机制与模型协同，还包括LLM行业推荐、uplift建模、calibration和竞价等方向。要求包括扎实的编程与算法能力、熟悉Python或C++，有广告竞价经验者优先。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "高级数据开发工程师",
+      "company": "去哪儿旅行",
+      "location": "北京",
+      "category": "Data Engineer",
+      "level": "Senior",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/258466",
+      "description": "岗位职责包括离线/实时数据仓库的规划与建设、离线/实时数据服务的设计与开发、数据治理等。要求本科、3–5年经验，薪资25–45K，工作地点北京。需要3年以上数据开发经验，熟悉数据仓库建模和ETL开发，具备一定的Java、Redis开发基础。技术栈：要求熟悉Hadoop生态的Hive、Kafka、Flink等组件。大规模实时数仓落地经验者优先，并对湖仓一体有一定了解和应用。",
+      "snippet": "岗位职责包括离线/实时数据仓库的规划与建设、离线/实时数据服务的设计与开发、数据治理等。要求本科、3–5年经验，薪资25–45K，工作地点北京。需要3年以上数据开发经验，熟悉数据仓库建模和ETL开发，具备一定的Java、Redis开发基础。技术栈：要求熟悉Hadoop生态的Hive、Kafka、Flink等组件。大规模实时数仓落地经验者优先，并对湖仓一体有一定了解和应用。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "资深数据开发工程师",
+      "company": "米哈游",
+      "location": "上海",
+      "category": "Data Engineer",
+      "level": "Senior",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/220744",
+      "description": "负责广告业务归因系统开发；负责广告基础数据建设，包括数据系统搭建、数据模型建设、离线/实时数据流开发。任职要求包括3年以上大数据项目经验、精通SQL并有调优经验，并熟悉Hadoop、Spark、Flink、Hive、Kafka等技术栈。",
+      "snippet": "负责广告业务归因系统开发；负责广告基础数据建设，包括数据系统搭建、数据模型建设、离线/实时数据流开发。任职要求包括3年以上大数据项目经验、精通SQL并有调优经验，并熟悉Hadoop、Spark、Flink、Hive、Kafka等技术栈。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "多模态大模型算法工程师",
+      "company": "字节跳动",
+      "location": "北京",
+      "category": "ML Engineer",
+      "level": "Mid",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/374385",
+      "description": "岗位聚焦电商场景，负责图文、图视频等多模态大模型底座的预训练与对齐，并沉淀算法库以提高复用率。任职要求包括熟悉InternVL、LLaVA-Next、DeepSeek-VL等多模态大模型，并有CV或多模态项目经验者优先。地点北京，经验1-3年，学历要求硕士。",
+      "snippet": "岗位聚焦电商场景，负责图文、图视频等多模态大模型底座的预训练与对齐，并沉淀算法库以提高复用率。任职要求包括熟悉InternVL、LLaVA-Next、DeepSeek-VL等多模态大模型，并有CV或多模态项目经验者优先。地点北京，经验1-3年，学历要求硕士。",
+      "descriptionSource": "search-snippet"
+    }
+  ]
+}
