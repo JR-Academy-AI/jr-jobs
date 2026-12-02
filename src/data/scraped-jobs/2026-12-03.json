@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-03",
+  "jobs": [
+    {
+      "market": "AU",
+      "title": "Senior Software Engineer - AI Team",
+      "company": "Nuix",
+      "location": "Sydney NSW",
+      "category": "AI Engineer",
+      "level": "Senior",
+      "applyUrl": "https://careers.nuix.com/jobs/8093495-senior-software-engineer-ai-team",
+      "description": "Nuix is growing a new AI engineering team in Sydney that owns Enrich, its AI data-enrichment product, and builds new AI and agentic capability into the Nuix Neo platform. The role is hands-on and mentoring-focused, covering non-functional quality such as security, performance and DevOps. It is aimed at engineers who have already shipped AI-backed software.",
+      "snippet": "Nuix is growing a new AI engineering team in Sydney that owns Enrich, its AI data-enrichment product, and builds new AI and agentic capability into the Nuix Neo platform. The role is hands-on and mentoring-focused, covering non-functional quality such as security, performance and DevOps. It is aimed at engineers who have already shipped AI-backed software.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Machine Learning Engineer / Applied Scientist",
+      "company": "Ferocia",
+      "location": "Melbourne VIC",
+      "category": "ML Engineer",
+      "level": "Senior",
+      "applyUrl": "https://ferocia.com.au/careers/ml-engineer-applied-scientist",
+      "description": "Machine Learning Engineer / Applied Scientist at Ferocia — hiring for your research brain, can support your engineering growth. The role sits in the Data & AI team at Ferocia, with hybrid work in Melbourne. Ferocia is currently only hiring in Melbourne or adjacent areas.",
+      "snippet": "Machine Learning Engineer / Applied Scientist at Ferocia — hiring for your research brain, can support your engineering growth. The role sits in the Data & AI team at Ferocia, with hybrid work in Melbourne. Ferocia is currently only hiring in Melbourne or adjacent areas.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Senior Data Scientist",
+      "company": "Go1",
+      "location": "Australia (Remote)",
+      "category": "Data Scientist",
+      "level": "Senior",
+      "applyUrl": "https://job-boards.greenhouse.io/go1au/jobs/4660940005",
+      "description": "Senior Data Scientist at Go1, Australia - Remote. The role centres on statistical and machine learning systems that use large language models.",
+      "snippet": "Senior Data Scientist at Go1, Australia - Remote. The role centres on statistical and machine learning systems that use large language models.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Data Scientist",
+      "company": "InfoTrack",
+      "location": "Sydney / Melbourne / Brisbane",
+      "category": "Data Scientist",
+      "level": "Mid",
+      "applyUrl": "https://ats.rippling.com/en-GB/infotrack-careers/jobs/d10bb59f-723e-48c2-b821-22f4352b3bdd",
+      "description": "InfoTrack's Rippling careers page lists a Data Scientist role with Sydney, Australia, Melbourne, Australia, Brisbane, Australia as locations. The role focuses on predictive modelling and machine learning.",
+      "snippet": "InfoTrack's Rippling careers page lists a Data Scientist role with Sydney, Australia, Melbourne, Australia, Brisbane, Australia as locations. The role focuses on predictive modelling and machine learning.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Senior Software Engineer, AI Scheduling",
+      "company": "Deputy",
+      "location": "Sydney / Melbourne",
+      "category": "AI Engineer",
+      "level": "Senior",
+      "applyUrl": "https://jobs.lever.co/deputy/3b74806c-695c-492f-a0ef-ea332dc8bb41",
+      "description": "Deputy's AI Scheduling team works on one of the most used parts of the product. The posting asks for backend experience and the ability to make architecture decisions for the scheduling product. It lists 4+ years of experience as a backend software engineer and PHP or Go in production, along with tools such as MySQL, Redis, and gRPC.",
+      "snippet": "Deputy's AI Scheduling team works on one of the most used parts of the product. The posting asks for backend experience and the ability to make architecture decisions for the scheduling product. It lists 4+ years of experience as a backend software engineer and PHP or Go in production, along with tools such as MySQL, Redis, and gRPC.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Senior Data Engineer",
+      "company": "Octopus Deploy",
+      "location": "Australia",
+      "category": "Data Engineer",
+      "level": "Senior",
+      "applyUrl": "https://octopus.com/company/careers/4005762201",
+      "description": "The posting describes a Data Platform role on the Platform group's small team, serving internal teams and customers. The role focuses on shaping the future of the company's Data Platform that serves both internal organisation and customers. It asks for 3+ years and demonstrable experience as a data (or software-engineer), explicitly building Data Platform capabilities, using modern cloud based technology.",
+      "snippet": "The posting describes a Data Platform role on the Platform group's small team, serving internal teams and customers. The role focuses on shaping the future of the company's Data Platform that serves both internal organisation and customers. It asks for 3+ years and demonstrable experience as a data (or software-engineer), explicitly building Data Platform capabilities, using modern cloud based technology.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Senior Data Engineer",
+      "company": "Karbon",
+      "location": "Melbourne VIC",
+      "category": "Data Engineer",
+      "level": "Senior",
+      "applyUrl": "https://job-boards.greenhouse.io/karbon/jobs/5754205004",
+      "description": "Karbon describes itself as a global practice management software company for accounting firms, with a distributed team across several countries. The role asks for at least seven years as a data engineer, with Databricks expertise preferred and experience with dbt and Fivetran-type tools. The Greenhouse page lists the location as Melbourne, VIC, Australia.",
+      "snippet": "Karbon describes itself as a global practice management software company for accounting firms, with a distributed team across several countries. The role asks for at least seven years as a data engineer, with Databricks expertise preferred and experience with dbt and Fivetran-type tools. The Greenhouse page lists the location as Melbourne, VIC, Australia.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Senior Machine Learning Engineer",
+      "company": "Prezzee",
+      "location": "Sydney NSW",
+      "category": "ML Engineer",
+      "level": "Senior",
+      "applyUrl": "https://job-boards.greenhouse.io/prezzee/jobs/4570398006",
+      "description": "Prezzee's Senior Machine Learning Engineer role focuses on fraud detection and customer experience, and asks for model deployment experience on AWS, GCP, or Azure.",
+      "snippet": "Prezzee's Senior Machine Learning Engineer role focuses on fraud detection and customer experience, and asks for model deployment experience on AWS, GCP, or Azure.",
+      "descriptionSource": "search-snippet"
+    }
+  ]
+}
