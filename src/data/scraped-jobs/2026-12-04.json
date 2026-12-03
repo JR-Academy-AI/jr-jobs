@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T07:30:00+11:00",
+  "auMode": "过渡",
+  "cnMode": "淡季",
+  "sources": [
+    "seek.com.au",
+    "smartrecruiters.com",
+    "nowcoder.com"
+  ],
+  "stats": {
+    "auCandidates": 20,
+    "auLive": 3,
+    "cnCandidates": 14,
+    "cnLive": 3
+  },
+  "jobs": [
+    {
+      "market": "AU",
+      "title": "Data Analytics and Visualisation Specialist",
+      "company": "CSIRO",
+      "location": "Melbourne VIC",
+      "category": "Data Scientist",
+      "level": "Mid",
+      "applyUrl": "https://www.seek.com.au/job/55679501",
+      "description": "Experience building custom visualisation solutions with tools such as Leaflet, D3.js, Plotly, Bokeh, Vega or Shiny. Advanced data cleaning and statistical analysis skills in Python or R. To be eligible to apply for this advertised role you must be an Australian Citizen. The role also requires Baseline security clearance.",
+      "snippet": "Experience building custom visualisation solutions with tools such as Leaflet, D3.js, Plotly, Bokeh, Vega or Shiny. Advanced data cleaning and statistical analysis skills in Python or R. To be eligible to apply for this advertised role you must be an Australian Citizen. The role also requires Baseline security clearance.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Data Engineer",
+      "company": "OFX",
+      "location": "Sydney NSW",
+      "category": "Data Engineer",
+      "level": "Senior",
+      "applyUrl": "https://jobs.smartrecruiters.com/OFX1/744000149512179-data-engineer",
+      "description": "contributing to the delivery of high quality data, including ingestion, maintenance, optimisations and solutions. 5+ years of experience in data engineering, preferably in financial services, Fintech or similar industries. BigQuery (preferred), SQL, Python or Java. Working across AWS and GCP, data ingestion, transformation, and warehousing.",
+      "snippet": "contributing to the delivery of high quality data, including ingestion, maintenance, optimisations and solutions. 5+ years of experience in data engineering, preferably in financial services, Fintech or similar industries. BigQuery (preferred), SQL, Python or Java. Working across AWS and GCP, data ingestion, transformation, and warehousing.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "EL1 Assistant Director Water Information and Data Analytics",
+      "company": "Murray-Darling Basin Authority",
+      "location": "Canberra ACT",
+      "category": "Data Scientist",
+      "level": "Senior",
+      "applyUrl": "https://www.seek.com.au/job/57849016",
+      "description": "Providing technical leadership on improving river operations processes and automation. Making sure the MDBA's joint water monitoring program delivers reliable, up-to-date water information for daily and flood operations. Supporting the operation, maintenance and development of the MDBA's river operations business systems.",
+      "snippet": "Providing technical leadership on improving river operations processes and automation. Making sure the MDBA's joint water monitoring program delivers reliable, up-to-date water information for daily and flood operations. Supporting the operation, maintenance and development of the MDBA's river operations business systems.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "多模态大模型算法工程师（2027届）",
+      "company": "安克创新",
+      "location": "深圳",
+      "category": "ML Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/463084",
+      "description": "探索多模态大模型、世界模型和生成式模型及AIGC在具身智能领域的研究方法；负责数据构建、指令微调、偏好对齐及RLHF等工作；负责大规模多模态基础模型及评测体系的建设。面向2027届毕业生，要求硕士及以上学历，专业为计算机、电子、数学等相关方向。",
+      "snippet": "探索多模态大模型、世界模型和生成式模型及AIGC在具身智能领域的研究方法；负责数据构建、指令微调、偏好对齐及RLHF等工作；负责大规模多模态基础模型及评测体系的建设。面向2027届毕业生，要求硕士及以上学历，专业为计算机、电子、数学等相关方向。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "图像工程师（2026届）",
+      "company": "大华股份",
+      "location": "杭州",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/411010",
+      "description": "负责相机的3A算法开发、优化、调试与维护；覆盖线性、宽动态、人脸自适应、车辆、夜晚等场景的自适应开发；设计图像质量评价系统并推进产品化；评估新ISP芯片的图像质量；设计3A代码框架；调试优化传统与AI的ISP流程；负责图像项目的开发管理及自动化测试开发。本科及以上学历，主修模式识别、图像处理、机器视觉或相关方向；熟悉C/C++与嵌入式开发。",
+      "snippet": "负责相机的3A算法开发、优化、调试与维护；覆盖线性、宽动态、人脸自适应、车辆、夜晚等场景的自适应开发；设计图像质量评价系统并推进产品化；评估新ISP芯片的图像质量；设计3A代码框架；调试优化传统与AI的ISP流程；负责图像项目的开发管理及自动化测试开发。本科及以上学历，主修模式识别、图像处理、机器视觉或相关方向；熟悉C/C++与嵌入式开发。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "AI Infra研发工程师",
+      "company": "凯读投资",
+      "location": "北京",
+      "category": "MLOps/AI Infra",
+      "level": "Mid",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/435169",
+      "description": "构建基于PyTorch的分布式训练系统，实现混合并行和大规模模型训练，定制CUDA内核和内存优化；开发用于高频交易场景的低延迟推理引擎。要求深厚的C++、Python功底，能手写高性能CUDA算子，深入理解PyTorch内部机制。薪资50-80K × 15个月。",
+      "snippet": "构建基于PyTorch的分布式训练系统，实现混合并行和大规模模型训练，定制CUDA内核和内存优化；开发用于高频交易场景的低延迟推理引擎。要求深厚的C++、Python功底，能手写高性能CUDA算子，深入理解PyTorch内部机制。薪资50-80K × 15个月。",
+      "descriptionSource": "search-snippet"
+    }
+  ]
+}
