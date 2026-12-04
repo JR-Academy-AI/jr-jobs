@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T07:30:00+10:00",
+  "auMode": "过渡",
+  "cnMode": "淡季",
+  "sources": [
+    "atlassian.com",
+    "recruitment.macquarie.com",
+    "careers.insigniafinancial.com.au",
+    "campus.niuqizp.com",
+    "jobs.niuqizp.com"
+  ],
+  "stats": {
+    "auCandidates": 20,
+    "auLive": 7,
+    "cnCandidates": 12,
+    "cnLive": 7
+  },
+  "jobs": [
+    {
+      "market": "AU",
+      "title": "Principal Machine Learning Engineer",
+      "company": "MYOB",
+      "location": "Sydney / Melbourne, Australia",
+      "category": "ML Engineer",
+      "level": "Senior",
+      "applyUrl": "https://jobs.lever.co/myob-2/34139e5f-67e4-4a6a-9d94-55e3584247f3",
+      "description": "Listed for Melbourne or Sydney as a permanent, hybrid role. It focuses on designing and implementing machine learning systems from the ground up, with a focus on large language models (LLMs) and foundation models tailored to small business needs. It asks for experience with AWS services like SageMaker and Bedrock, plus frameworks such as TensorFlow and PyTorch.",
+      "snippet": "Listed for Melbourne or Sydney as a permanent, hybrid role. It focuses on designing and implementing machine learning systems from the ground up, with a focus on large language models (LLMs) and foundation models tailored to small business needs. It asks for experience with AWS services like SageMaker and Bedrock, plus frameworks such as TensorFlow and PyTorch.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Senior Data Engineer",
+      "company": "Ippon Technologies",
+      "location": "Melbourne, Australia",
+      "category": "Data Engineer",
+      "level": "Senior",
+      "applyUrl": "https://jobs.lever.co/ippon/7a386870-ab0f-4df1-aba0-10f6f1ebbdbe",
+      "description": "Ippon Technologies Senior Data Engineer, Melbourne, Data Practice – Data Engineering, Hybrid role. The position centres on data pipelines and requires experience with Databricks/Snowflake and Python, SQL, ETL, DBT, Redshift, Kafka and Spark, plus knowledge of Big Data technologies and cloud data warehouses.",
+      "snippet": "Ippon Technologies Senior Data Engineer, Melbourne, Data Practice – Data Engineering, Hybrid role. The position centres on data pipelines and requires experience with Databricks/Snowflake and Python, SQL, ETL, DBT, Redshift, Kafka and Spark, plus knowledge of Big Data technologies and cloud data warehouses.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Senior Data Engineer (Assistant Manager)",
+      "company": "Macquarie Group",
+      "location": "Sydney, Australia",
+      "category": "Data Engineer",
+      "level": "Senior",
+      "applyUrl": "https://recruitment.macquarie.com/en_US/careers/JobDetail?jobId=19352",
+      "description": "Macquarie Group Senior Data Engineer (Assistant Manager) role, dated March 2026. It asks for 8–10 years of data engineering background with strong Big Data capabilities, and lists Advanced skills in Python, Java, SQL, and shell scripting among its requirements.",
+      "snippet": "Macquarie Group Senior Data Engineer (Assistant Manager) role, dated March 2026. It asks for 8–10 years of data engineering background with strong Big Data capabilities, and lists Advanced skills in Python, Java, SQL, and shell scripting among its requirements.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "AI and Automation Specialist – Risk",
+      "company": "Insignia Financial",
+      "location": "Sydney, Australia",
+      "category": "AI Engineer",
+      "level": "Mid",
+      "applyUrl": "https://careers.insigniafinancial.com.au/job/SYDNEY-AI-and-Automation-Specialist-Risk-NSW-2000/1365480766/",
+      "description": "AI and Automation Specialist – Risk (Sydney, dated 7 Aug 2026) asks for SQL and Python skills, some exposure to AI or ML in a commercial setting, and pipeline experience. Financial services experience is a plus. Permanent Full Time role.",
+      "snippet": "AI and Automation Specialist – Risk (Sydney, dated 7 Aug 2026) asks for SQL and Python skills, some exposure to AI or ML in a commercial setting, and pipeline experience. Financial services experience is a plus. Permanent Full Time role.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "AI Product Lead",
+      "company": "Insignia Financial",
+      "location": "Sydney, Australia",
+      "category": "AI Product / PM",
+      "level": "Senior",
+      "applyUrl": "https://careers.insigniafinancial.com.au/job/SYDNEY-AI-Product-Lead-NSW-2000/1367031366/",
+      "description": "AI Product Lead (Sydney, dated 8 Sept 2026) is for someone who has led or shaped AI and ML products from concept through delivery.",
+      "snippet": "AI Product Lead (Sydney, dated 8 Sept 2026) is for someone who has led or shaped AI and ML products from concept through delivery.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "GCP Data Engineer – Data Modelling",
+      "company": "Insignia Financial",
+      "location": "Melbourne, Australia",
+      "category": "Data Engineer",
+      "level": "Mid",
+      "applyUrl": "https://careers.insigniafinancial.com.au/job/MELBOURNE-GCP-Data-Engineer-Data-Modelling-VIC-3008/1363955466/",
+      "description": "GCP Data Engineer – Data Modelling (Melbourne, dated 7 Jul 2026) sits in the Data Engineering team and works on a Google Cloud platform built on BigQuery. The posting frames the platform as paving the way for future machine learning and AI innovations.",
+      "snippet": "GCP Data Engineer – Data Modelling (Melbourne, dated 7 Jul 2026) sits in the Data Engineering team and works on a Google Cloud platform built on BigQuery. The posting frames the platform as paving the way for future machine learning and AI innovations.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Senior Analytics Engineer (WRAP Platform)",
+      "company": "Insignia Financial",
+      "location": "Sydney, Australia",
+      "category": "Data Engineer",
+      "level": "Senior",
+      "applyUrl": "https://careers.insigniafinancial.com.au/job/SYDNEY-Senior-Analytics-Engineer-%28WRAP-Platform%29-NSW-2000/1361941266/",
+      "description": "Senior Analytics Engineer (WRAP Platform) (Sydney, dated 26 May 2026) covers building reusable data assets for reporting and advanced analytics across Wrap. As Senior Analytics Engineer, you will design, build and maintain trusted, reusable data assets.",
+      "snippet": "Senior Analytics Engineer (WRAP Platform) (Sydney, dated 26 May 2026) covers building reusable data assets for reporting and advanced analytics across Wrap. As Senior Analytics Engineer, you will design, build and maintain trusted, reusable data assets.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "大模型算法工程师 (Seed 2027届)",
+      "company": "字节跳动",
+      "location": "北京 / 上海 / 深圳",
+      "category": "ML Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://campus.niuqizp.com/job-vrr5ZznCz.html",
+      "description": "参与大语言模型的训练、微调、推理优化及前沿研究工作。工作地点为北京、上海、深圳、杭州、南京、广州。面向2026年9月-2027年8月毕业的硕士及以上学历。",
+      "snippet": "参与大语言模型的训练、微调、推理优化及前沿研究工作。工作地点为北京、上海、深圳、杭州、南京、广州。面向2026年9月-2027年8月毕业的硕士及以上学历。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "算法工程师 (2027届)",
+      "company": "拼多多",
+      "location": "上海",
+      "category": "ML Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://campus.niuqizp.com/job-vUyNLNz5M.html",
+      "description": "拼多多2027届校招算法工程师，工作地点为上海，招聘100人，学历要求为硕士及以上。岗位方向包括搜索、推荐、广告、风控和智能客服等效果优化，要求熟悉机器学习或深度学习。",
+      "snippet": "拼多多2027届校招算法工程师，工作地点为上海，招聘100人，学历要求为硕士及以上。岗位方向包括搜索、推荐、广告、风控和智能客服等效果优化，要求熟悉机器学习或深度学习。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "大模型广告系统算法工程师（北斗 2027届）",
+      "company": "美团",
+      "location": "北京",
+      "category": "ML Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://campus.niuqizp.com/job-vkU5zZ5tL.html",
+      "description": "美团【北斗】大模型广告系统算法工程师，2027届本科及以上。岗位聚焦广告系统中的大模型应用，包括领域LLM构建以及结合强化学习的广告召回、排序建模。",
+      "snippet": "美团【北斗】大模型广告系统算法工程师，2027届本科及以上。岗位聚焦广告系统中的大模型应用，包括领域LLM构建以及结合强化学习的广告召回、排序建模。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "混元大语言模型后训练算法工程师",
+      "company": "腾讯",
+      "location": "深圳 / 北京 / 上海",
+      "category": "ML Engineer",
+      "level": "Mid",
+      "applyUrl": "https://jobs.niuqizp.com/job-vmU55NnaZ.html",
+      "description": "腾讯混元大语言模型后训练算法工程师（深圳/北京/上海）。要求计算机科学/软件工程/人工智能等相关专业硕士及以上学历，需要奖励模型和RLHF方面的实践经验。",
+      "snippet": "腾讯混元大语言模型后训练算法工程师（深圳/北京/上海）。要求计算机科学/软件工程/人工智能等相关专业硕士及以上学历，需要奖励模型和RLHF方面的实践经验。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "大模型应用算法工程师-rednote国际化（2027校招）",
+      "company": "小红书",
+      "location": "上海",
+      "category": "ML Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://campus.niuqizp.com/job-vwU5C5NzZ.html",
+      "description": "It covers tracking frontier work on large language models, multimodal models, and reinforcement learning, and applying it to machine translation and multilingual understanding. It also covers exploring LLM, multimodal, and diffusion models for search and recommendation for overseas users.",
+      "snippet": "It covers tracking frontier work on large language models, multimodal models, and reinforcement learning, and applying it to machine translation and multilingual understanding. It also covers exploring LLM, multimodal, and diffusion models for search and recommendation for overseas users.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "Agent/大模型算法工程师-rednote国际化（2027校招）",
+      "company": "小红书",
+      "location": "上海",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://campus.niuqizp.com/job-vmk5C5NzN.html",
+      "description": "The role covers Agent system end-to-end development for rednote governance, content understanding and editing scenarios, plus work on Agentic RL post-training. The stated requirements include familiarity with mainstream Agent architectures such as Multi-Agent, Context Engineering, and ReAct/PlanAct/CodeAct, and the posting asks for a bachelor's degree or higher in a related field.",
+      "snippet": "The role covers Agent system end-to-end development for rednote governance, content understanding and editing scenarios, plus work on Agentic RL post-training. The stated requirements include familiarity with mainstream Agent architectures such as Multi-Agent, Context Engineering, and ReAct/PlanAct/CodeAct, and the posting asks for a bachelor's degree or higher in a related field.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "AI算法工程师(AI4SEC方向)（2027校招）",
+      "company": "小红书",
+      "location": "北京",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://campus.niuqizp.com/job-vYU5C5NzL.html",
+      "description": "小红书2027校招AI算法工程师(AI4SEC方向)，职责包括RAG优化和Agent规划，偏向安全领域的大模型应用。",
+      "snippet": "小红书2027校招AI算法工程师(AI4SEC方向)，职责包括RAG优化和Agent规划，偏向安全领域的大模型应用。",
+      "descriptionSource": "search-snippet"
+    }
+  ]
+}
