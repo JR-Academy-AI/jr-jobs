@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T07:30:00+10:00",
+  "auMode": "过渡",
+  "cnMode": "淡季",
+  "sources": [
+    "seek.com.au",
+    "careers.bhp.com",
+    "groupcareers.singtel.com",
+    "jobs.deloitte.com.au",
+    "careers.laingorourke.com.au",
+    "nowcoder.com"
+  ],
+  "stats": {
+    "auCandidates": 18,
+    "auLive": 6,
+    "cnCandidates": 11,
+    "cnLive": 7
+  },
+  "jobs": [
+    {
+      "market": "AU",
+      "title": "Senior Data Engineer",
+      "company": "Macquarie Group",
+      "location": "Sydney, Australia",
+      "category": "Data Engineer",
+      "level": "Senior",
+      "applyUrl": "https://www.seek.com.au/job/58878785",
+      "description": "Senior Data Engineer role at Macquarie Group centred on big data tooling. Deep expertise in SQL, dbt and AWS data services, particularly Redshift, S3 and Glue. 4+ years of experience in Cloud, Data Engineering roles with strong Python and Bash scripting skills. Macquarie Group is a global financial services group.",
+      "snippet": "Senior Data Engineer role at Macquarie Group centred on big data tooling. Deep expertise in SQL, dbt and AWS data services, particularly Redshift, S3 and Glue. 4+ years of experience in Cloud, Data Engineering roles with strong Python and Bash scripting skills. Macquarie Group is a global financial services group.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Financial Services Technology Consulting, Data & Analytics",
+      "company": "EY Australia",
+      "location": "Sydney, Australia",
+      "category": "Data Engineer",
+      "level": "Mid",
+      "applyUrl": "https://www.seek.com.au/job/56122955",
+      "description": "Financial Services Technology Consulting, Data & Analytics at EY Australia. Minimum salary for Consultant is $90,000 including 10.0% superannuation. Full time, Sydney CBD and Inner West area. Opportunities in EY's financial services business unit covering data analytics, engineering and AI/ML for financial services clients.",
+      "snippet": "Financial Services Technology Consulting, Data & Analytics at EY Australia. Minimum salary for Consultant is $90,000 including 10.0% superannuation. Full time, Sydney CBD and Inner West area. Opportunities in EY's financial services business unit covering data analytics, engineering and AI/ML for financial services clients.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Specialist Data Scientist",
+      "company": "BHP",
+      "location": "Brisbane, Australia",
+      "category": "Data Scientist",
+      "level": "Senior",
+      "applyUrl": "https://careers.bhp.com/job/Specialist-Data-Scientist-Brisbane/1368559500/",
+      "description": "Specialist Data Scientist at BHP's Data Analytics team. Building scalable data products and analytical solutions for maintenance productivity across BHP's assets. Strong Python and SQL for predictive, prescriptive and descriptive modelling. Machine learning, statistical modelling and large language models for NLP and automation. Brisbane-based, permanent, flexible working options.",
+      "snippet": "Specialist Data Scientist at BHP's Data Analytics team. Building scalable data products and analytical solutions for maintenance productivity across BHP's assets. Strong Python and SQL for predictive, prescriptive and descriptive modelling. Machine learning, statistical modelling and large language models for NLP and automation. Brisbane-based, permanent, flexible working options.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Data Engineer – Scam Detection & Fraud Analytics",
+      "company": "Optus",
+      "location": "Sydney, Australia",
+      "category": "Data Engineer",
+      "level": "Mid",
+      "applyUrl": "https://groupcareers.singtel.com/job/Data-Engineer-Sydn/1366584366/",
+      "description": "Optus Data Engineer role building the data foundation for scam detection capabilities. Designing and operating scalable data platforms turning telecom event data into trusted insights for scam prevention. Stack: Databricks, Spark/PySpark, SQL, Python, Delta Lake. Minimum 3+ years in fraud, financial crime or AML data engineering. Hybrid, Sydney (Macquarie Park).",
+      "snippet": "Optus Data Engineer role building the data foundation for scam detection capabilities. Designing and operating scalable data platforms turning telecom event data into trusted insights for scam prevention. Stack: Databricks, Spark/PySpark, SQL, Python, Delta Lake. Minimum 3+ years in fraud, financial crime or AML data engineering. Hybrid, Sydney (Macquarie Park).",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "AI & Data Platform Engineering, Multiple Opportunities Available",
+      "company": "Deloitte",
+      "location": "Sydney, Australia",
+      "category": "AI Engineer",
+      "level": "Mid",
+      "applyUrl": "https://jobs.deloitte.com.au/job/Sydney-AI-&-Data-Platform-Engineering-Multiple-Opportunities-Available-NSW/1367076466/",
+      "description": "AI & Data Platform Engineering, Multiple Opportunities Available at Deloitte. Design and build AI-enabled applications, agentic workflows, analytics products and data platforms. Stack: Python, SQL, AWS, Azure, GCP, Databricks, Snowflake, dbt. 3+ years industry experience; consulting background highly regarded. Sydney, Brisbane, Melbourne, Perth. Posted 6 Nov 2026.",
+      "snippet": "AI & Data Platform Engineering, Multiple Opportunities Available at Deloitte. Design and build AI-enabled applications, agentic workflows, analytics products and data platforms. Stack: Python, SQL, AWS, Azure, GCP, Databricks, Snowflake, dbt. 3+ years industry experience; consulting background highly regarded. Sydney, Brisbane, Melbourne, Perth. Posted 6 Nov 2026.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Senior Data Engineer",
+      "company": "Laing O'Rourke",
+      "location": "Brisbane, Australia",
+      "category": "Data Engineer",
+      "level": "Senior",
+      "applyUrl": "https://careers.laingorourke.com.au/jobs/senior-data-engineer-brisbane-qld-australia-d3d702e0-15d1-4ad9-8d46-1a995f6360dc",
+      "description": "Senior Data Engineer at Laing O'Rourke, Fortitude Valley Brisbane. Designing and optimising cloud-based data pipelines and delivering data products for reporting and AI initiatives. Stack: Azure Data Factory, Databricks, Spark, SQL, ETL/ELT. Setting standards for data governance and quality. Mentoring team members. Hybrid. Posted 2 September 2026.",
+      "snippet": "Senior Data Engineer at Laing O'Rourke, Fortitude Valley Brisbane. Designing and optimising cloud-based data pipelines and delivering data products for reporting and AI initiatives. Stack: Azure Data Factory, Databricks, Spark, SQL, ETL/ELT. Setting standards for data governance and quality. Mentoring team members. Hybrid. Posted 2 September 2026.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "算法工程师",
+      "company": "字节跳动",
+      "location": "上海",
+      "category": "ML Engineer",
+      "level": "Mid",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/310118",
+      "description": "岗位主要面向穿山甲（Pangle）广告业务的行业收入目标，涉及电商、线索、下载等全链路优化，与产品、运营团队协作。需要较强的编程与算法能力，熟悉Python或C++；具备业务理解和沟通协作能力。有广告竞价或行业优化经验者优先，有搜索、广告、推荐业务经历及策略、模型、开发全栈能力者也会被优先考虑。薪资30-60K·15薪，工作地点：上海。",
+      "snippet": "岗位主要面向穿山甲（Pangle）广告业务的行业收入目标，涉及电商、线索、下载等全链路优化，与产品、运营团队协作。需要较强的编程与算法能力，熟悉Python或C++；具备业务理解和沟通协作能力。有广告竞价或行业优化经验者优先，有搜索、广告、推荐业务经历及策略、模型、开发全栈能力者也会被优先考虑。薪资30-60K·15薪，工作地点：上海。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "数据研发工程师",
+      "company": "滴滴",
+      "location": "北京 / 上海",
+      "category": "Data Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/137296",
+      "description": "滴滴2026届校招数据研发工程师，网申时间2026/08/13至2026/12/19，招聘城市北京和上海。岗位职责包括数据中台和数仓建设，熟悉Java或Python之一。薪资20-30K·15薪。",
+      "snippet": "滴滴2026届校招数据研发工程师，网申时间2026/08/13至2026/12/19，招聘城市北京和上海。岗位职责包括数据中台和数仓建设，熟悉Java或Python之一。薪资20-30K·15薪。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "算法工程师",
+      "company": "百度",
+      "location": "北京",
+      "category": "ML Engineer",
+      "level": "Mid",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/285194",
+      "description": "百度社招算法工程师，工作地点北京，要求1-3年经验，岗位是百度搜索策略部的相关性团队，工作内容涉及大模型应用。",
+      "snippet": "百度社招算法工程师，工作地点北京，要求1-3年经验，岗位是百度搜索策略部的相关性团队，工作内容涉及大模型应用。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "文心一言-大模型Agent算法实习生",
+      "company": "百度",
+      "location": "北京",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/341784",
+      "description": "文心一言-大模型Agent算法实习生，工作地点北京，薪资250-400元/天。参与负责多模态大模型SFT训练和效果评估，以及大模型相关指令对齐、RLHF和Agent机制研发。",
+      "snippet": "文心一言-大模型Agent算法实习生，工作地点北京，薪资250-400元/天。参与负责多模态大模型SFT训练和效果评估，以及大模型相关指令对齐、RLHF和Agent机制研发。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "抖音电商 - 数据科学家",
+      "company": "字节跳动",
+      "location": "北京",
+      "category": "Data Scientist",
+      "level": "Mid",
+      "applyUrl": "https://www.nowcoder.com/job/45760",
+      "description": "抖音电商 - 数据科学家，北京，薪酬20K-50K，要求2年以上工作经验，本科及以上。",
+      "snippet": "抖音电商 - 数据科学家，北京，薪酬20K-50K，要求2年以上工作经验，本科及以上。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "数据科学家（实习）",
+      "company": "阿里巴巴",
+      "location": "北京 / 上海",
+      "category": "Data Scientist",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/job/1954?jobIds=28097",
+      "description": "阿里巴巴数据科学家实习岗位，日薪250-300元，地点：北京、上海，要求计算机或统计类背景以及Python/R/SQL能力。",
+      "snippet": "阿里巴巴数据科学家实习岗位，日薪250-300元，地点：北京、上海，要求计算机或统计类背景以及Python/R/SQL能力。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "大模型/搜索/推荐/广告算法工程师",
+      "company": "拼多多",
+      "location": "上海",
+      "category": "ML Engineer",
+      "level": "Mid",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/352882",
+      "description": "拼多多社招大模型/搜索/推荐/广告算法工程师，工作地点上海，年薪40-60K，要求硕士学历，具备大模型训练和微调流程经验。",
+      "snippet": "拼多多社招大模型/搜索/推荐/广告算法工程师，工作地点上海，年薪40-60K，要求硕士学历，具备大模型训练和微调流程经验。",
+      "descriptionSource": "search-snippet"
+    }
+  ]
+}
