@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T07:30:00+10:00",
+  "auMode": "过渡",
+  "cnMode": "淡季",
+  "sources": ["seek.com.au", "careers.virginaustralia.com", "nowcoder.com", "join.qq.com"],
+  "stats": {
+    "auCandidates": 50,
+    "auLive": 2,
+    "cnCandidates": 40,
+    "cnLive": 4,
+    "note": "ALREADY_SEEN pool 1976 entries; many major companies exhausted. Canva/Meituan/Peoplebank jobs found but excluded as near-duplicates of prior days."
+  },
+  "jobs": [
+    {
+      "market": "AU",
+      "title": "Agile Business Analyst",
+      "company": "PEXA",
+      "location": "Melbourne, VIC",
+      "category": "Business Analyst",
+      "level": "Mid",
+      "applyUrl": "https://www.seek.com.au/job/56327336",
+      "description": "Agile Business Analyst role at PEXA on Exchange Lodgement Services team in Melbourne CBD, full time. Responsibilities include creating user stories with detailed acceptance criteria, taking an API First design approach and validating designs with the Product Owner, and engaging customers to validate assumptions and pain points. Requirements include strong problem-solving and communication skills, experience with APIs or integration design, skill with JIRA and Confluence, and Microsoft Office.",
+      "snippet": "Agile Business Analyst role at PEXA on Exchange Lodgement Services team in Melbourne CBD, full time. Responsibilities include creating user stories with detailed acceptance criteria, taking an API First design approach and validating designs with the Product Owner, and engaging customers to validate assumptions and pain points. Requirements include strong problem-solving and communication skills, experience with APIs or integration design, skill with JIRA and Confluence, and Microsoft Office.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Data Engineer",
+      "company": "Virgin Australia",
+      "location": "Melbourne VIC / Brisbane QLD / Sydney NSW",
+      "category": "Data Engineer",
+      "level": "Mid",
+      "applyUrl": "https://careers.virginaustralia.com/jobs/data-engineer-melbourne-vic-australia-brisbane-qld-sydney-nsw",
+      "description": "Data Engineer at Virgin Australia, covering Melbourne VIC, Brisbane QLD, and Sydney NSW locations. Responsibilities include building and maintaining data pipelines using Python and SQL, creating scalable data pipelines and model-ready datasets. Requirements include strong SQL and Python, cloud experience with Databricks (preferred) or Snowflake, AWS Redshift or Azure. The role involves validating data quality, building data warehouses or lakehouses, and troubleshooting failed pipelines.",
+      "snippet": "Data Engineer at Virgin Australia, covering Melbourne VIC, Brisbane QLD, and Sydney NSW locations. Responsibilities include building and maintaining data pipelines using Python and SQL, creating scalable data pipelines and model-ready datasets. Requirements include strong SQL and Python, cloud experience with Databricks (preferred) or Snowflake, AWS Redshift or Azure. The role involves validating data quality, building data warehouses or lakehouses, and troubleshooting failed pipelines.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "AI应用研发工程师",
+      "company": "Alibaba Cloud",
+      "location": "北京/上海/杭州/广州/南京/深圳",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/444938",
+      "description": "阿里云AI应用研发工程师（2027届实习），工作地点：北京/广州/杭州/南京/上海/深圳，毕业时间2026.11至2027.10。职责：深入业务场景做需求洞察和归因分析，参与Agent核心模块、RAG知识库和全链路观测开发。要求：有Agent或RAG项目经验为加分项，了解vLLM/Ollama等推理框架。",
+      "snippet": "阿里云AI应用研发工程师（2027届实习），工作地点：北京/广州/杭州/南京/上海/深圳，毕业时间2026.11至2027.10。职责：深入业务场景做需求洞察和归因分析，参与Agent核心模块、RAG知识库和全链路观测开发。要求：有Agent或RAG项目经验为加分项，了解vLLM/Ollama等推理框架。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "大模型应用开发工程师",
+      "company": "Alibaba",
+      "location": "上海/北京/杭州/广州",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/439325",
+      "description": "阿里巴巴大模型应用开发工程师（2027届实习），工作地点：广州/上海/杭州/北京。职责：负责将大模型（LLM）能力落地到实际业务场景，设计并开发AI Agent系统及其框架，参与Prompt工程、知识库建设、AI Agent系统开发以及LLMOps流程。要求：熟练掌握Java、Python、Go、C++中至少一门语言，熟悉LangChain、Dify等开发框架。",
+      "snippet": "阿里巴巴大模型应用开发工程师（2027届实习），工作地点：广州/上海/杭州/北京。职责：负责将大模型（LLM）能力落地到实际业务场景，设计并开发AI Agent系统及其框架，参与Prompt工程、知识库建设、AI Agent系统开发以及LLMOps流程。要求：熟练掌握Java、Python、Go、C++中至少一门语言，熟悉LangChain、Dify等开发框架。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "AI产品经理",
+      "company": "Tencent",
+      "location": "深圳",
+      "category": "AI Product / PM",
+      "level": "Graduate",
+      "applyUrl": "https://join.qq.com/post_detail.html?postid=1310631402664067072",
+      "description": "腾讯AI产品经理（2027届），深圳，职责：定义AI产品方向，包括需求定义、方案设计和效果验证，推动从概念到上线的完整闭环。在游戏业务方向负责AI产品从0到1全周期管理，主导智能工具、AI智能体的落地全流程。要求：善于借助AI工具拆解复杂问题，对AI输出进行高质量判断，具备用户同理心和商业敏感度，了解大模型能力边界。",
+      "snippet": "腾讯AI产品经理（2027届），深圳，职责：定义AI产品方向，包括需求定义、方案设计和效果验证，推动从概念到上线的完整闭环。在游戏业务方向负责AI产品从0到1全周期管理，主导智能工具、AI智能体的落地全流程。要求：善于借助AI工具拆解复杂问题，对AI输出进行高质量判断，具备用户同理心和商业敏感度，了解大模型能力边界。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "算法工程师",
+      "company": "Huawei",
+      "location": "北京/上海/深圳",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/418724",
+      "description": "华为算法工程师（2027届校招，上海华为技术有限公司），工作地点：北京/上海/深圳，投递时间2026年10月10日-2028年11月10日。职责：从事AI算法研究和工程开发，涵盖语音、图像、自然语言处理、大模型等核心AI方向。要求：计算机、人工智能、数学等相关专业，硕士及以上学历，有扎实的算法基础和编程能力。",
+      "snippet": "华为算法工程师（2027届校招，上海华为技术有限公司），工作地点：北京/上海/深圳，投递时间2026年10月10日-2028年11月10日。职责：从事AI算法研究和工程开发，涵盖语音、图像、自然语言处理、大模型等核心AI方向。要求：计算机、人工智能、数学等相关专业，硕士及以上学历，有扎实的算法基础和编程能力。",
+      "descriptionSource": "search-snippet"
+    }
+  ]
+}
