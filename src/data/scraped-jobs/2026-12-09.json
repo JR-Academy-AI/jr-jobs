@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T09:03:32+11:00",
+  "auMode": "过渡",
+  "cnMode": "淡季",
+  "sources": ["careers.vic.gov.au", "nowcoder.com"],
+  "stats": {
+    "auCandidates": 38,
+    "auLive": 1,
+    "cnCandidates": 22,
+    "cnLive": 3,
+    "note": "ALREADY_SEEN pool ~2000 entries; most AU companies exhausted. ESV confirmed new (closes 11 Dec). CN: MiniMax 大模型算法工程师 dropped as near-duplicate of AU|MiniMax|大模型算法工程师（2026届校招）. AU candidates from SEEK mostly returned listing/hub URLs or aggregators; prosple graduate roles mostly closed Apr-Sep 2026."
+  },
+  "jobs": [
+    {
+      "market": "AU",
+      "title": "Senior Data Scientist",
+      "company": "Energy Safe Victoria",
+      "location": "Southbank, Melbourne VIC",
+      "category": "Data Scientist",
+      "level": "Senior",
+      "applyUrl": "https://www.careers.vic.gov.au/job/senior-data-scientist-64719",
+      "description": "Senior Data Scientist at Energy Safe Victoria, Southbank, Melbourne VIC. Full-time, ongoing, hybrid. Develop innovative solutions by designing, building and deploying predictive, statistical and machine learning models using Python, SQL, Azure Machine Learning, Fabric and Databricks. Explore emerging technologies by supporting the development, testing and evaluation of agentic AI solutions. Tertiary qualifications in Computer Science, Data Science, Artificial Intelligence or a related field. Advanced Python and SQL skills, with experience developing reliable, production-ready analytical solutions. Experience across the machine learning lifecycle, including model deployment, versioning, monitoring and retraining using Azure Machine Learning, Fabric and/or Databricks. Base salary (ESV 4) $144,991 plus 12% super. Applications close COB Friday 11 December 2026.",
+      "snippet": "Senior Data Scientist at Energy Safe Victoria, Southbank, Melbourne VIC. Full-time, ongoing, hybrid. Develop innovative solutions by designing, building and deploying predictive, statistical and machine learning models using Python, SQL, Azure Machine Learning, Fabric and Databricks. Explore emerging technologies by supporting the development, testing and evaluation of agentic AI solutions. Tertiary qualifications in Computer Science, Data Science, Artificial Intelligence or a related field. Advanced Python and SQL skills, with experience developing reliable, production-ready analytical solutions. Experience across the machine learning lifecycle, including model deployment, versioning, monitoring and retraining using Azure Machine Learning, Fabric and/or Databricks. Base salary (ESV 4) $144,991 plus 12% super. Applications close COB Friday 11 December 2026.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "大模型算法工程师（北斗计划）",
+      "company": "美团",
+      "location": "北京",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/395936",
+      "description": "该岗位是美团'北斗'计划下的大模型算法工程师（校招/实习，北京，面向2026届）。职责：研究方向包括大模型智能体与工具调用、深度搜索、多模态基础模型、分布式后训练与推理加速，以及基于时空场景的用户意图理解等。要求：学历方面，岗位要求硕士及以上学历，博士优先，计算机、数学或统计学等相关专业。需要在Query理解、召回、排序等方向有实践经验，并具备大模型相关经验者优先。编程上需熟练使用Python或C++，并在主流深度学习框架（如PyTorch、TensorFlow）上有实操经验。",
+      "snippet": "该岗位是美团'北斗'计划下的大模型算法工程师（校招/实习，北京，面向2026届）。职责：研究方向包括大模型智能体与工具调用、深度搜索、多模态基础模型、分布式后训练与推理加速，以及基于时空场景的用户意图理解等。要求：学历方面，岗位要求硕士及以上学历，博士优先，计算机、数学或统计学等相关专业。需要在Query理解、召回、排序等方向有实践经验，并具备大模型相关经验者优先。编程上需熟练使用Python或C++，并在主流深度学习框架（如PyTorch、TensorFlow）上有实操经验。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "算法工程师-LLM强化学习",
+      "company": "京东",
+      "location": "北京",
+      "category": "ML Engineer",
+      "level": "Mid",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/370184",
+      "description": "该岗位是京东社招的'算法工程师-LLM强化学习'，地点在北京，要求硕士学历、1-3年经验。职责：岗位会参与大模型在实际业务中的落地，覆盖智能问答、RAG和Agent等方向。需要在特定领域中继续训练大模型，结合微调与强化学习来提升业务效果。还要持续关注大模型与强化学习的前沿进展，以提高算法效率和性能。要求：硕士及以上学历，专业为计算机、数学、运筹学或统计学等相关方向。熟悉大模型前沿技术，理解其训练和微调方法。掌握强化学习体系，熟悉PPO、A3C、DQN等主流算法。",
+      "snippet": "该岗位是京东社招的'算法工程师-LLM强化学习'，地点在北京，要求硕士学历、1-3年经验。职责：岗位会参与大模型在实际业务中的落地，覆盖智能问答、RAG和Agent等方向。需要在特定领域中继续训练大模型，结合微调与强化学习来提升业务效果。还要持续关注大模型与强化学习的前沿进展，以提高算法效率和性能。要求：硕士及以上学历，专业为计算机、数学、运筹学或统计学等相关方向。熟悉大模型前沿技术，理解其训练和微调方法。掌握强化学习体系，熟悉PPO、A3C、DQN等主流算法。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "27届秋招-算法工程师",
+      "company": "滴滴",
+      "location": "北京",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/460167",
+      "description": "岗位职责：参与公司核心算法的设计与开发，成果将应用于滴滴各产品线。构建高效率的算法平台，优化各环节的司机乘客体验。任职要求：2027届本科及以上学历毕业生，计算机、电子工程、自动化、数学等相关专业。需要熟悉常用算法与数据结构，并掌握至少一门编程语言的开发经验，例如C++、Java、Scala或Python。需要在机器学习、数据挖掘、NLP、最优化等方向至少一个有基础，有相关项目经验者优先；了解海量数据处理（如Hadoop、Spark）者优先。踏实勤奋，自我驱动，善于沟通，动手能力强，视野开阔，具有创造性思维。",
+      "snippet": "岗位职责：参与公司核心算法的设计与开发，成果将应用于滴滴各产品线。构建高效率的算法平台，优化各环节的司机乘客体验。任职要求：2027届本科及以上学历毕业生，计算机、电子工程、自动化、数学等相关专业。需要熟悉常用算法与数据结构，并掌握至少一门编程语言的开发经验，例如C++、Java、Scala或Python。需要在机器学习、数据挖掘、NLP、最优化等方向至少一个有基础，有相关项目经验者优先；了解海量数据处理（如Hadoop、Spark）者优先。踏实勤奋，自我驱动，善于沟通，动手能力强，视野开阔，具有创造性思维。",
+      "descriptionSource": "search-snippet"
+    }
+  ]
+}
