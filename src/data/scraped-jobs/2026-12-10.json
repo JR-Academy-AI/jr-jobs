@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T07:30:00+10:00",
+  "auMode": "过渡",
+  "cnMode": "淡季",
+  "sources": ["seek.com.au", "nowcoder.com"],
+  "stats": {
+    "auCandidates": 42,
+    "auLive": 1,
+    "cnCandidates": 28,
+    "cnLive": 1
+  },
+  "jobs": [
+    {
+      "market": "AU",
+      "title": "Machine Learning Engineer",
+      "company": "Elula",
+      "location": "Sydney, NSW",
+      "category": "ML Engineer",
+      "level": "Mid",
+      "applyUrl": "https://www.seek.com.au/job/55629414",
+      "description": "The role centres on building data pipelines for AI products and engineering large, complex datasets into production-grade data models. Required experience: extracting value from large, disconnected datasets, strong SQL and relational database skills, at least one programming language (Python, R, Scala, Java or similar), and commercial experience building big data pipelines on cloud platforms, preferably AWS, using tools such as Spark or Glue. Financial services or retail banking experience preferred.",
+      "snippet": "The role centres on building data pipelines for AI products and engineering large, complex datasets into production-grade data models. Required experience: extracting value from large, disconnected datasets, strong SQL and relational database skills, at least one programming language (Python, R, Scala, Java or similar), and commercial experience building big data pipelines on cloud platforms, preferably AWS, using tools such as Spark or Glue. Financial services or retail banking experience preferred.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "算法实习生-LLM与AI Agent方向",
+      "company": "商汤科技",
+      "location": "北京",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/294620",
+      "description": "岗位职责：参与LLM与AI Agent方向的研究，紧跟学术界和工业界前沿，致力于构建行业内领先的LLM与Agent算法；并结合产品和业务需求，优化LLM，Agent模型，提高系统整体的性能。任职要求：较强的算法开发能力，熟悉常见的深度学习框架，有模型训练和性能调优的经验，熟悉C++、python、shell等一种或多种编程语言；熟悉LLM与Agent技术领域的最新研究成果，有实际项目经验者优先。",
+      "snippet": "岗位职责：参与LLM与AI Agent方向的研究，紧跟学术界和工业界前沿，致力于构建行业内领先的LLM与Agent算法；并结合产品和业务需求，优化LLM，Agent模型，提高系统整体的性能。任职要求：较强的算法开发能力，熟悉常见的深度学习框架，有模型训练和性能调优的经验，熟悉C++、python、shell等一种或多种编程语言；熟悉LLM与Agent技术领域的最新研究成果，有实际项目经验者优先。",
+      "descriptionSource": "search-snippet"
+    }
+  ]
+}
