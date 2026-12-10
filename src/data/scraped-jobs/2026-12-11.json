@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T08:58:48+1100",
+  "auMode": "过渡",
+  "cnMode": "淡季",
+  "sources": ["seek.com.au", "nowcoder.com"],
+  "stats": {
+    "auCandidates": 38,
+    "auLive": 2,
+    "cnCandidates": 28,
+    "cnLive": 2
+  },
+  "jobs": [
+    {
+      "market": "AU",
+      "title": "Business Analyst",
+      "company": "Findex",
+      "location": "Melbourne, VIC",
+      "category": "Business Analyst",
+      "level": "Mid",
+      "applyUrl": "https://www.seek.com.au/job/55658454",
+      "description": "Full time, posted 29d ago. The role is in an agile environment, responsible for undertaking a range of requirement gathering activities. It asks for a tertiary qualification in Business or an IT/Technology discipline and minimum two years' experience in a similar role.",
+      "snippet": "Full time, posted 29d ago. The role is in an agile environment, responsible for undertaking a range of requirement gathering activities. It asks for a tertiary qualification in Business or an IT/Technology discipline and minimum two years' experience in a similar role.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Lead Data Engineer",
+      "company": "Neospot",
+      "location": "Melbourne CBD, VIC",
+      "category": "Data Engineer",
+      "level": "Senior",
+      "applyUrl": "https://www.seek.com.au/job/57771701",
+      "description": "As a Lead Data Engineer, you will be comfortable being hands-on, as well as a coach to the team. The role exists within a fast-moving insights team working on building a data-driven digital channel.",
+      "snippet": "As a Lead Data Engineer, you will be comfortable being hands-on, as well as a coach to the team. The role exists within a fast-moving insights team working on building a data-driven digital channel.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "科研算法工程师（大模型与AIGC方向-2026）",
+      "company": "群核科技",
+      "location": "杭州",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/407496",
+      "description": "负责面向空间智能的AI算法研发工作，包括但不限于多模态大模型、AIGC等相关技术。要求：计算机、数学或相关专业本科及以上，硕士博士优先。扎实的代码基础，熟练使用C++/Java/Python中至少一种，并熟悉TensorFlow或PyTorch等深度学习框架。在大语言模型或多模态模型（预训练、微调、对齐）、文生图/视频（扩散模型、ControlNet）、3D生成（几何、材质、高斯重建）中至少一个方向有技术积累。",
+      "snippet": "负责面向空间智能的AI算法研发工作，包括但不限于多模态大模型、AIGC等相关技术。要求：计算机、数学或相关专业本科及以上，硕士博士优先。扎实的代码基础，熟练使用C++/Java/Python中至少一种，并熟悉TensorFlow或PyTorch等深度学习框架。在大语言模型或多模态模型（预训练、微调、对齐）、文生图/视频（扩散模型、ControlNet）、3D生成（几何、材质、高斯重建）中至少一个方向有技术积累。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "算法工程师",
+      "company": "蚂蚁集团",
+      "location": "北京/杭州",
+      "category": "AI Engineer",
+      "level": "Mid",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/358936",
+      "description": "社招的 LLM 算法岗位（北京/杭州）负责大模型研发全流程，涉及模型设计、训练、部署和评测。学历要求为计算机、数据科学相关专业毕业1年以上的研究生，并优先考虑有大模型或 NLP 经验者。",
+      "snippet": "社招的 LLM 算法岗位（北京/杭州）负责大模型研发全流程，涉及模型设计、训练、部署和评测。学历要求为计算机、数据科学相关专业毕业1年以上的研究生，并优先考虑有大模型或 NLP 经验者。",
+      "descriptionSource": "search-snippet"
+    }
+  ]
+}
