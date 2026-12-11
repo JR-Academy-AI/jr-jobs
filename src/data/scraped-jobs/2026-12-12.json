@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T08:53:32+10:00",
+  "auMode": "过渡",
+  "cnMode": "淡季",
+  "sources": ["seek.com.au", "atlassian.com", "yingjiesheng.com"],
+  "stats": {
+    "auCandidates": 42,
+    "auLive": 2,
+    "cnCandidates": 22,
+    "cnLive": 0
+  },
+  "jobs": [
+    {
+      "market": "AU",
+      "title": "Senior Data Engineer",
+      "company": "Macquarie Group",
+      "location": "Sydney, NSW",
+      "category": "Data Engineer",
+      "level": "Senior",
+      "applyUrl": "https://www.seek.com.au/job/58878785",
+      "description": "builds big data ETL frameworks in a DevOps setup. The listing's requirements include Spark (preferably with Python), Presto or Trino, data warehousing/ETL concepts, AWS (EC2, S3, IAM, EKS, RDS), Linux, and CI/CD tools. Listed benefits include flexible work options and professional development.",
+      "snippet": "builds big data ETL frameworks in a DevOps setup. The listing's requirements include Spark (preferably with Python), Presto or Trino, data warehousing/ETL concepts, AWS (EC2, S3, IAM, EKS, RDS), Linux, and CI/CD tools. Listed benefits include flexible work options and professional development.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Machine Learning Engineer",
+      "company": "Elula",
+      "location": "Sydney, NSW",
+      "category": "ML Engineer",
+      "level": "Mid",
+      "applyUrl": "https://www.seek.com.au/job/55629414",
+      "description": "The primary responsibilities centre on extracting value from large, disconnected datasets, SQL and relational databases, and building big data pipelines on cloud platforms, preferably AWS. Applicants are asked to submit your CV and a cover letter explaining what draws them to Elula and the role.",
+      "snippet": "The primary responsibilities centre on extracting value from large, disconnected datasets, SQL and relational databases, and building big data pipelines on cloud platforms, preferably AWS. Applicants are asked to submit your CV and a cover letter explaining what draws them to Elula and the role.",
+      "descriptionSource": "search-snippet"
+    }
+  ]
+}
