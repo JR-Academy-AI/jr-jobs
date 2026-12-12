@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T07:36:00+10:00",
+  "auMode": "过渡",
+  "cnMode": "淡季",
+  "sources": [
+    "greenhouse.io",
+    "au.gradconnection.com",
+    "nowcoder.com"
+  ],
+  "stats": {
+    "auCandidates": 38,
+    "auLive": 3,
+    "cnCandidates": 20,
+    "cnLive": 3
+  },
+  "jobs": [
+    {
+      "market": "AU",
+      "title": "Senior Machine Learning Engineer",
+      "company": "Zip Co",
+      "location": "Sydney, NSW",
+      "category": "ML Engineer",
+      "level": "Senior",
+      "applyUrl": "https://job-boards.greenhouse.io/zipcolimited/jobs/4563417006",
+      "description": "The role is hybrid, with two days a week in the Sydney office. It centres on AI/ML deployment, AI agent architectures, and RAG, and it asks for production-grade workflow experience with Databricks, Snowflake, and AWS. The job includes building a machine learning maturity roadmap for the AU business.",
+      "snippet": "The role is hybrid, with two days a week in the Sydney office. It centres on AI/ML deployment, AI agent architectures, and RAG, and it asks for production-grade workflow experience with Databricks, Snowflake, and AWS. The job includes building a machine learning maturity roadmap for the AU business.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Machine Learning Engineer (Content Understanding) Intern, TikTok Live Foundation Sydney - 2027 Start (PhD)",
+      "company": "TikTok",
+      "location": "Sydney, NSW",
+      "category": "ML Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://au.gradconnection.com/employers/tiktok/jobs/tiktok-machine-learning-engineer-content-understanding-intern-tiktok-live-foundation-sydney-2027-start-phd/",
+      "description": "This role asks for proficiency in at least one of Go, Python, Java, or C++, plus experience with a major deep learning framework such as PyTorch or TensorFlow.",
+      "snippet": "This role asks for proficiency in at least one of Go, Python, Java, or C++, plus experience with a major deep learning framework such as PyTorch or TensorFlow.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Machine Learning Engineer Intern, Trust and Safety Engineering - 2027 Start",
+      "company": "TikTok",
+      "location": "Sydney, NSW",
+      "category": "ML Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://au.gradconnection.com/employers/tiktok/jobs/tiktok-machine-learning-engineer-intern-trust-and-safety-engineering-2027-start/",
+      "description": "Candidates must be able to commit to internships from December 2026 to February 2027, and need to be PhD students in a computing or quantitative field.",
+      "snippet": "Candidates must be able to commit to internships from December 2026 to February 2027, and need to be PhD students in a computing or quantitative field.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "大模型算法工程师",
+      "company": "Meituan",
+      "location": "北京",
+      "category": "ML Engineer",
+      "level": "Mid",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/395936",
+      "description": "One posting focuses on Meituan's search business, which handles hundreds of millions of queries a day, and on using LLMs to improve the core search pipeline. Requirements include familiarity with Transformer architectures and LLMs, with depth in at least one area such as reinforcement learning, multimodal models, or model compression.",
+      "snippet": "One posting focuses on Meituan's search business, which handles hundreds of millions of queries a day, and on using LLMs to improve the core search pipeline. Requirements include familiarity with Transformer architectures and LLMs, with depth in at least one area such as reinforcement learning, multimodal models, or model compression.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "大模型算法工程师 (2026届)",
+      "company": "PDD",
+      "location": "上海",
+      "category": "ML Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/437030",
+      "description": "PDD campus listing for the 大模型算法工程师 role working on a multilingual, multimodal foundation model for e-commerce, covering data processing, pretraining, and SFT/RL stages. 参与构建及优化面向电商领域的多语言、多模态(图/视频/语音等)大模型基座. Located in 上海市长宁区, master's degree required, graduation between 2024.9 and 2026.8.",
+      "snippet": "PDD campus listing for the 大模型算法工程师 role working on a multilingual, multimodal foundation model for e-commerce, covering data processing, pretraining, and SFT/RL stages. 参与构建及优化面向电商领域的多语言、多模态(图/视频/语音等)大模型基座. Located in 上海市长宁区, master's degree required, graduation between 2024.9 and 2026.8.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "2027届校招 AI工程师",
+      "company": "Huawei",
+      "location": "北京/上海",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/462519",
+      "description": "华为2027届校招AI工程师方向，涵盖AI Infra、AI应用、AI模型、AI安全与隐私工程师岗位，工作城市包括北京、上海、深圳。AI Infra role covers AI data systems, training and inference systems, operator technology, and modeling and simulation. 要求本科及以上学历，计算机科学、AI等相关专业。",
+      "snippet": "华为2027届校招AI工程师方向，涵盖AI Infra、AI应用、AI模型、AI安全与隐私工程师岗位，工作城市包括北京、上海、深圳。AI Infra role covers AI data systems, training and inference systems, operator technology, and modeling and simulation. 要求本科及以上学历，计算机科学、AI等相关专业。",
+      "descriptionSource": "search-snippet"
+    }
+  ]
+}
