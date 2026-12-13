@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T09:00:49+11:00",
+  "auMode": "过渡",
+  "cnMode": "淡季",
+  "sources": [
+    "superloop-1733718881.teamtailor.com",
+    "lifeatcanva.com",
+    "nowcoder.com"
+  ],
+  "stats": {
+    "auCandidates": 42,
+    "auLive": 2,
+    "cnCandidates": 28,
+    "cnLive": 1
+  },
+  "jobs": [
+    {
+      "market": "AU",
+      "title": "Graduate AI Engineer",
+      "company": "Superloop",
+      "location": "Sydney, NSW",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://superloop-1733718881.teamtailor.com/jobs/8778175-graduate-ai-engineer",
+      "description": "building and improving agents and LLM-based tools, choosing between code-first and low-code options such as Copilot Studio. The engineer connects agents to internal systems through APIs, connectors and MCP tools, under least-privilege access. They also test agents and help monitor quality, usage and cost after launch. Governance duties include preparing agents for approval, keeping the agent register current, and flagging data-access risks. Required qualifications: Candidates need a recently completed or near-completed technical degree and solid Python (or similar language) skills, including APIs, JSON and Git. They also need experience building something with an LLM API or agent framework.",
+      "snippet": "building and improving agents and LLM-based tools, choosing between code-first and low-code options such as Copilot Studio. The engineer connects agents to internal systems through APIs, connectors and MCP tools, under least-privilege access. They also test agents and help monitor quality, usage and cost after launch. Governance duties include preparing agents for approval, keeping the agent register current, and flagging data-access risks. Required qualifications: Candidates need a recently completed or near-completed technical degree and solid Python (or similar language) skills, including APIs, JSON and Git. They also need experience building something with an LLM API or agent framework.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Engineering Manager - (ML) - Evaluation Platform",
+      "company": "Canva",
+      "location": "Sydney, NSW",
+      "category": "ML Engineer",
+      "level": "Senior",
+      "applyUrl": "https://www.lifeatcanva.com/en/jobs/6000000001353134/engineering-manager-ml-evaluation-platform/",
+      "description": "The Evaluation Platform team sits within Canva's AI Platform Group and owns the end-to-end evaluation lifecycle: test-like evals integrated into developer workflows, the Arena comparative evaluation service, monitoring evals sampled from production traffic, and human labelling tooling. The manager would own and evolve the evaluation platform strategy, consolidating test-like evals, comparative evaluation (Arena), monitoring evals, and labelling tooling into a coherent, self-serve platform. The role also covers coaching a team of 9+ engineers, running hiring and resourcing, and setting the team's planning and retrospective rituals. The listing asks for a history of technical people leadership, experience with ML evaluation, LLM systems, or ML platform engineering.",
+      "snippet": "The Evaluation Platform team sits within Canva's AI Platform Group and owns the end-to-end evaluation lifecycle: test-like evals integrated into developer workflows, the Arena comparative evaluation service, monitoring evals sampled from production traffic, and human labelling tooling. The manager would own and evolve the evaluation platform strategy, consolidating test-like evals, comparative evaluation (Arena), monitoring evals, and labelling tooling into a coherent, self-serve platform. The role also covers coaching a team of 9+ engineers, running hiring and resourcing, and setting the team's planning and retrospective rituals. The listing asks for a history of technical people leadership, experience with ML evaluation, LLM systems, or ML platform engineering.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "大模型应用开发工程师",
+      "company": "上海宽德投资管理中心（有限合伙）",
+      "location": "上海",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/426082",
+      "description": "The role covers applying LLMs with AI Agent, RAG, and MCP techniques. Work includes building tool-ecosystem integrations (database operations, web search, code execution, internal toolchain calls) and supporting other business units with agent best practices. It also involves designing a high-availability, low-latency AI service architecture. 参与大模型周边工具生态的建设，将数据库操作、联网搜索、代码执行、内部工具链调用等能力集成至模型内 is one example. The listed qualifications include solid programming skills in Python or C++, familiarity with mainstream LLM principles and basic agent development frameworks, and experience with agile workflows and containerized deployment and operations. Bachelor's degree is the education level listed. The page lists 600–1000 RMB per day, 4 days per week, and a minimum of 2 months.",
+      "snippet": "The role covers applying LLMs with AI Agent, RAG, and MCP techniques. Work includes building tool-ecosystem integrations (database operations, web search, code execution, internal toolchain calls) and supporting other business units with agent best practices. It also involves designing a high-availability, low-latency AI service architecture. 参与大模型周边工具生态的建设，将数据库操作、联网搜索、代码执行、内部工具链调用等能力集成至模型内 is one example. The listed qualifications include solid programming skills in Python or C++, familiarity with mainstream LLM principles and basic agent development frameworks, and experience with agile workflows and containerized deployment and operations. Bachelor's degree is the education level listed. The page lists 600–1000 RMB per day, 4 days per week, and a minimum of 2 months.",
+      "descriptionSource": "search-snippet"
+    }
+  ]
+}
