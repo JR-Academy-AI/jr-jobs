@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T09:00:40+11:00",
+  "auMode": "过渡",
+  "cnMode": "淡季",
+  "sources": ["careers.racv.com.au"],
+  "stats": {
+    "auCandidates": 48,
+    "auLive": 1,
+    "cnCandidates": 32,
+    "cnLive": 0
+  },
+  "jobs": [
+    {
+      "market": "AU",
+      "title": "Senior AI Engineer",
+      "company": "RACV",
+      "location": "Melbourne, VIC",
+      "category": "AI Engineer",
+      "level": "Senior",
+      "applyUrl": "https://careers.racv.com.au/job/485-Bourke-Street-Melbourne-Senior-AI-Engineer/1366442266/",
+      "description": "Experience with orchestration frameworks such as LangChain, LlamaIndex, PydanticAI, or Semantic Kernel is requested. The listing also expects 5+ years of enterprise software experience, with 3+ years in hands-on AI engineering. Other requirements include knowledge of AI security risks such as prompt injection and data leakage.",
+      "snippet": "Experience with orchestration frameworks such as LangChain, LlamaIndex, PydanticAI, or Semantic Kernel is requested. The listing also expects 5+ years of enterprise software experience, with 3+ years in hands-on AI engineering. Other requirements include knowledge of AI security risks such as prompt injection and data leakage.",
+      "descriptionSource": "search-snippet"
+    }
+  ]
+}
