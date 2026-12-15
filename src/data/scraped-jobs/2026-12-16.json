@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T07:30:00+10:00",
+  "auMode": "过渡",
+  "cnMode": "淡季",
+  "sources": [
+    "careers.woolworthsgroup.com.au",
+    "careers.energyaustralia.com.au",
+    "nowcoder.com",
+    "lagou.com"
+  ],
+  "stats": {
+    "auCandidates": 42,
+    "auLive": 2,
+    "cnCandidates": 28,
+    "cnLive": 3
+  },
+  "jobs": [
+    {
+      "market": "AU",
+      "title": "Senior Data and AI Engineer",
+      "company": "Woolworths Group",
+      "location": "Sydney, NSW",
+      "category": "Data Engineer",
+      "level": "Senior",
+      "applyUrl": "https://careers.woolworthsgroup.com.au/en_GB/apply/JobDetail/Senior-Data-AI-Engineer/112021",
+      "description": "The role focuses on building the data pipelines, models, and audience datasets that power our targeting and campaign measurement capabilities. It asks for 5+ years in data engineering with deep expertise in SQL, Python, dbt, Airflow, and BigQuery, plus ad-tech experience. Clean rooms and activation tools are listed as desirable.",
+      "snippet": "The role focuses on building the data pipelines, models, and audience datasets that power our targeting and campaign measurement capabilities. It asks for 5+ years in data engineering with deep expertise in SQL, Python, dbt, Airflow, and BigQuery, plus ad-tech experience. Clean rooms and activation tools are listed as desirable.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Senior Data Scientist",
+      "company": "EnergyAustralia",
+      "location": "Melbourne, VIC",
+      "category": "Data Scientist",
+      "level": "Senior",
+      "applyUrl": "https://careers.energyaustralia.com.au/jobs/senior-data-scientist-victoria-vic-australia-af08ba1e-700a-491a-b682-f7ed38f95cc2",
+      "description": "asks for a PhD or Master's in a technical field such as data science, computer science, statistics, or applied mathematics, or equivalent professional experience. It also asks for proven experience with end-to-end production machine learning pipelines, including data preparation, model building, and MLOps-based deployment. Other listed skills include Python and cloud platforms such as Databricks, AWS, Azure, and Google Cloud, plus NLP and generative AI/LLM experience.",
+      "snippet": "asks for a PhD or Master's in a technical field such as data science, computer science, statistics, or applied mathematics, or equivalent professional experience. It also asks for proven experience with end-to-end production machine learning pipelines, including data preparation, model building, and MLOps-based deployment. Other listed skills include Python and cloud platforms such as Databricks, AWS, Azure, and Google Cloud, plus NLP and generative AI/LLM experience.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "大模型应用开发工程师",
+      "company": "阿里巴巴",
+      "location": "上海",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/439325",
+      "description": "负责将大模型（LLM）能力落地到实际业务场景，并涉及AI Agent系统、LLMOps以及RAG优化等方向. 要求本科及以上学历，计算机、人工智能、软件工程、数学或相关专业，并熟练掌握 Java、Python、Go、C++ 中至少一门编程语言.",
+      "snippet": "负责将大模型（LLM）能力落地到实际业务场景，并涉及AI Agent系统、LLMOps以及RAG优化等方向. 要求本科及以上学历，计算机、人工智能、软件工程、数学或相关专业，并熟练掌握 Java、Python、Go、C++ 中至少一门编程语言.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "深度学习算法工程师",
+      "company": "之江实验室",
+      "location": "杭州",
+      "category": "ML Engineer",
+      "level": "Senior",
+      "applyUrl": "https://www.lagou.com/wn/jobs/9415793.html",
+      "description": "深度学习相关算法的代码实现、测试和验证。学历要求为机器学习、统计、应用数学、信号处理、人工智能、运筹优化或相关专业的硕士或博士。编程方面，要求熟练掌握至少一门编程语言，包括但不限于Python、MATLAB。",
+      "snippet": "深度学习相关算法的代码实现、测试和验证。学历要求为机器学习、统计、应用数学、信号处理、人工智能、运筹优化或相关专业的硕士或博士。编程方面，要求熟练掌握至少一门编程语言，包括但不限于Python、MATLAB。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "AI产品专家 (MJ002160)",
+      "company": "百融云创",
+      "location": "北京",
+      "category": "AI Product / PM",
+      "level": "Senior",
+      "applyUrl": "https://www.lagou.com/wn/jobs/12377026.html",
+      "description": "AI产品专家 (MJ002160)40k-60k·13薪。对AI产品的商业成功负责。探索大模型/智能体在金融场景的落地，应用方向包括但不限于：营销、风控、运营、客服、合规。要求本科以上学历，8年以上工作经验。有大模型和Agent智能体相关3年以上工作经验。",
+      "snippet": "AI产品专家 (MJ002160)40k-60k·13薪。对AI产品的商业成功负责。探索大模型/智能体在金融场景的落地，应用方向包括但不限于：营销、风控、运营、客服、合规。要求本科以上学历，8年以上工作经验。有大模型和Agent智能体相关3年以上工作经验。",
+      "descriptionSource": "search-snippet"
+    }
+  ]
+}
