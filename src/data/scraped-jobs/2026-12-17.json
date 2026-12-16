@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T08:52:42+10:00",
+  "auMode": "过渡",
+  "cnMode": "淡季",
+  "sources": ["seek.com.au", "atlassian.com", "nowcoder.com"],
+  "stats": {
+    "auCandidates": 42,
+    "auLive": 6,
+    "cnCandidates": 26,
+    "cnLive": 5
+  },
+  "jobs": [
+    {
+      "market": "AU",
+      "title": "Principal AI Engineer",
+      "company": "MCS Consulting",
+      "location": "Sydney, NSW",
+      "category": "AI Engineer",
+      "level": "Senior",
+      "applyUrl": "https://www.seek.com.au/job/56720638?type=standard",
+      "description": "The team builds computer vision for practical systems that solve real-world problems in security, surveillance and search and rescue applications. Requirements: A Computer Science degree or equivalent, 5+ years experience in scientific computing or computer vision, proficiency in modern C++ and TensorFlow, experience with embedded systems, and a good grasp of image processing concepts.",
+      "snippet": "The team builds computer vision for practical systems that solve real-world problems in security, surveillance and search and rescue applications. Requirements: A Computer Science degree or equivalent, 5+ years experience in scientific computing or computer vision, proficiency in modern C++ and TensorFlow, experience with embedded systems, and a good grasp of image processing concepts.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Senior Data Scientist",
+      "company": "Toyota Finance Australia",
+      "location": "Sydney, NSW",
+      "category": "Data Scientist",
+      "level": "Senior",
+      "applyUrl": "https://www.seek.com.au/job/55464951?type=standout",
+      "description": "You'll be successful in this role if you have advanced knowledge of analytics and data processing technologies and architectures. Advanced programming skills for working with large volumes of messy, complex data. A proven track record building, testing, deploying and tuning statistical, quantitative or machine learning models in Python, R or SAS. (E.g. GLM, Random Forest, GBM, Neural Nets, KNN) Proven experience in building, testing deploying and optimising statistical, quantitative or machine learning and predictive models using Python, R or SAS.",
+      "snippet": "You'll be successful in this role if you have advanced knowledge of analytics and data processing technologies and architectures. Advanced programming skills for working with large volumes of messy, complex data. A proven track record building, testing, deploying and tuning statistical, quantitative or machine learning models in Python, R or SAS. (E.g. GLM, Random Forest, GBM, Neural Nets, KNN) Proven experience in building, testing deploying and optimising statistical, quantitative or machine learning and predictive models using Python, R or SAS.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Business Analyst",
+      "company": "Findex",
+      "location": "Melbourne, VIC",
+      "category": "Business Analyst",
+      "level": "Mid",
+      "applyUrl": "https://www.seek.com.au/job/55658454",
+      "description": "The analyst works in agile, cross-functional teams alongside product owners, developers and subject matter experts. Duties include gathering requirements, running user acceptance testing, handling customer queries, and maintaining relationships with business stakeholders undertaking a range of requirement gathering activities - working closely with the product owner, development team and subject matter experts. Requirements: a tertiary qualification in business or IT, at least two years in a similar role, and experience eliciting requirements and writing business requirements documents. It also asks for Jira and Confluence (or equivalent tools), agile delivery experience, and strong communication, stakeholder management and organisation skills.",
+      "snippet": "The analyst works in agile, cross-functional teams alongside product owners, developers and subject matter experts. Duties include gathering requirements, running user acceptance testing, handling customer queries, and maintaining relationships with business stakeholders undertaking a range of requirement gathering activities - working closely with the product owner, development team and subject matter experts. Requirements: a tertiary qualification in business or IT, at least two years in a similar role, and experience eliciting requirements and writing business requirements documents. It also asks for Jira and Confluence (or equivalent tools), agile delivery experience, and strong communication, stakeholder management and organisation skills.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Senior Data Engineer",
+      "company": "Flybuys",
+      "location": "Melbourne, VIC",
+      "category": "Data Engineer",
+      "level": "Senior",
+      "applyUrl": "https://www.seek.com.au/job/58965873?type=standout",
+      "description": "Requirements: 5+ years of experience in a similar role using AWS Cloud resources. Solid Devops Experience (building pipelines and using IAC infrastructure as code). Previous experience using Airflow. Relevant experience in data warehousing and data management technologies, such as Snowflake. Must have hands on experience working with Python programming language. It is also a condition of employment that successful applicants provide evidence of compliance with Flybuys (Loyalty Pacific) Vaccination Policy and to undergo a National Police Check prior to commencing.",
+      "snippet": "Requirements: 5+ years of experience in a similar role using AWS Cloud resources. Solid Devops Experience (building pipelines and using IAC infrastructure as code). Previous experience using Airflow. Relevant experience in data warehousing and data management technologies, such as Snowflake. Must have hands on experience working with Python programming language. It is also a condition of employment that successful applicants provide evidence of compliance with Flybuys (Loyalty Pacific) Vaccination Policy and to undergo a National Police Check prior to commencing.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Financial Services Technology Consulting, Data & Analytics",
+      "company": "EY",
+      "location": "Sydney, NSW",
+      "category": "Data Engineer",
+      "level": "Mid",
+      "applyUrl": "https://www.seek.com.au/job/56122955?type=standout",
+      "description": "The team sits within EY's FSO practice and covers from next generation solution architecture, large scale data and technology delivery through to data risk, controls and governance. Listed role families include Data Engineering and Development, Data Architects, Cloud Architects, Data Modellers, plus data governance, data operations, and technical business or data analysis roles. Requirements: passionate about solving big complex problems using data and technology and Financial Services experience (either industry or consulting and appropriate to your level). The minimum salary for Consultant is $90,000 including 10.0% superannuation.",
+      "snippet": "The team sits within EY's FSO practice and covers from next generation solution architecture, large scale data and technology delivery through to data risk, controls and governance. Listed role families include Data Engineering and Development, Data Architects, Cloud Architects, Data Modellers, plus data governance, data operations, and technical business or data analysis roles. Requirements: passionate about solving big complex problems using data and technology and Financial Services experience (either industry or consulting and appropriate to your level). The minimum salary for Consultant is $90,000 including 10.0% superannuation.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Senior Machine Learning Systems Engineer",
+      "company": "Atlassian",
+      "location": "Melbourne, VIC (Remote AU)",
+      "category": "ML Engineer",
+      "level": "Senior",
+      "applyUrl": "https://www.atlassian.com/company/careers/details/27025",
+      "description": "Work includes building AI features used across Atlassian products, partnering with other engineering teams on company-wide initiatives, doing code reviews and documentation, and mentoring junior team members. Requirements: At least 6 years of general software engineering experience, including 2+ years building ML or AI infrastructure, platforms, or systems. Experience taking end-to-end ML systems from data engineering through serving and monitoring. Experience designing scalable, fault-tolerant distributed systems for ML. Good Python skills and familiarity with PyTorch, TensorFlow, or JAX. Some experience with MLOps and CI/CD pipelines for continuous training, deployment, and monitoring.",
+      "snippet": "Work includes building AI features used across Atlassian products, partnering with other engineering teams on company-wide initiatives, doing code reviews and documentation, and mentoring junior team members. Requirements: At least 6 years of general software engineering experience, including 2+ years building ML or AI infrastructure, platforms, or systems. Experience taking end-to-end ML systems from data engineering through serving and monitoring. Experience designing scalable, fault-tolerant distributed systems for ML. Good Python skills and familiarity with PyTorch, TensorFlow, or JAX. Some experience with MLOps and CI/CD pipelines for continuous training, deployment, and monitoring.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "AI算法工程师",
+      "company": "传音控股",
+      "location": "深圳",
+      "category": "AI Engineer",
+      "level": "Mid",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/446353?urlSource=sitemap",
+      "description": "RAG链路的日常开发与迭代，包括数据清洗、文档切分、向量化和检索策略优化。配合完成大模型的指令微调数据构建与训练，并持续优化系统级Prompt。参与企业级Agent的功能开发，如工具调用接口封装与多轮对话状态管理。要求1到3年算法研发经验，熟悉Transformer等主流深度学习架构，熟练使用PyTorch；了解LoRA、P-Tuning等微调手段及vLLM等部署加速工具。",
+      "snippet": "RAG链路的日常开发与迭代，包括数据清洗、文档切分、向量化和检索策略优化。配合完成大模型的指令微调数据构建与训练，并持续优化系统级Prompt。参与企业级Agent的功能开发，如工具调用接口封装与多轮对话状态管理。要求1到3年算法研发经验，熟悉Transformer等主流深度学习架构，熟练使用PyTorch；了解LoRA、P-Tuning等微调手段及vLLM等部署加速工具。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "AI算法工程师（27届校招）",
+      "company": "广联达",
+      "location": "上海 / 北京",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/466404",
+      "description": "2027届毕业生，硕士及以上学历，参与AI核心算法模型的研究、设计、训练、调优与迭代，负责模型数据处理、数据集构建、模型预训练、微调、Prompt工程，协同推进项目落地；熟练掌握Python编程语言，熟悉Pytorch/TensorFlow任意一种主流深度学习框架，熟悉LLM/VLM大模型；开源项目贡献/高品质论文作者/参加过全国大赛者优先。",
+      "snippet": "2027届毕业生，硕士及以上学历，参与AI核心算法模型的研究、设计、训练、调优与迭代，负责模型数据处理、数据集构建、模型预训练、微调、Prompt工程，协同推进项目落地；熟练掌握Python编程语言，熟悉Pytorch/TensorFlow任意一种主流深度学习框架，熟悉LLM/VLM大模型；开源项目贡献/高品质论文作者/参加过全国大赛者优先。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "算法工程师-AIGC基模方向（27届秋招）",
+      "company": "深圳虾皮信息科技",
+      "location": "深圳",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/462200",
+      "description": "参与图像/视频生成基础大模型的研发，包括模型结构设计、预训练、后训练和算法优化。另外还需协助搭建训练体系（数据管道、数据质量与评测）以及大规模生成模型的预训练基础设施，并跟进多模态大模型的前沿成果。要求硕士及以上学历，专业为计算机、人工智能或数学等相关方向，扎实的机器学习和深度学习基础，熟悉Transformer、Diffusion、Flow Matching等模型架构，能熟练使用Python与PyTorch。",
+      "snippet": "参与图像/视频生成基础大模型的研发，包括模型结构设计、预训练、后训练和算法优化。另外还需协助搭建训练体系（数据管道、数据质量与评测）以及大规模生成模型的预训练基础设施，并跟进多模态大模型的前沿成果。要求硕士及以上学历，专业为计算机、人工智能或数学等相关方向，扎实的机器学习和深度学习基础，熟悉Transformer、Diffusion、Flow Matching等模型架构，能熟练使用Python与PyTorch。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "多模态大模型算法工程师（27届校招）",
+      "company": "安克创新",
+      "location": "深圳",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/463084?urlSource=sitemap",
+      "description": "探索研究具身智能领域的多模态大模型、世界模型、生成式模型、AIGC等人工智能前沿技术；探索大规模多模态理解与生成交织的基础模型，并进行极致系统优化；数据建设、指令微调、偏好对齐、RLHF、模型优化；2027届毕业生，硕士及以上学历，计算机、电子、数学等相关专业，在计算机视觉、多模态大模型等一个或多个领域有较深入的研究，在CVPR、ECCV、ICCV、NeurIPS、ICLR等顶级会议发表论文者优先。",
+      "snippet": "探索研究具身智能领域的多模态大模型、世界模型、生成式模型、AIGC等人工智能前沿技术；探索大规模多模态理解与生成交织的基础模型，并进行极致系统优化；数据建设、指令微调、偏好对齐、RLHF、模型优化；2027届毕业生，硕士及以上学历，计算机、电子、数学等相关专业，在计算机视觉、多模态大模型等一个或多个领域有较深入的研究，在CVPR、ECCV、ICCV、NeurIPS、ICLR等顶级会议发表论文者优先。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "机器人VLA大模型算法工程师（27届校招）",
+      "company": "广州小鹏汽车科技",
+      "location": "广州",
+      "category": "AI Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/462409",
+      "description": "负责机器人系统中机器学习算法的研究、开发与优化；负责机器人多模态数据的收集、清洗、标注；面向2027届应届生，专业为计算机、人工智能、机器人、电子或自动化等相关方向，需要扎实的机器学习基础，熟悉Transformer和VLA等技术，能用PyTorch或TensorFlow等框架，熟练使用Python，发表过顶级会议或期刊论文者优先。",
+      "snippet": "负责机器人系统中机器学习算法的研究、开发与优化；负责机器人多模态数据的收集、清洗、标注；面向2027届应届生，专业为计算机、人工智能、机器人、电子或自动化等相关方向，需要扎实的机器学习基础，熟悉Transformer和VLA等技术，能用PyTorch或TensorFlow等框架，熟练使用Python，发表过顶级会议或期刊论文者优先。",
+      "descriptionSource": "search-snippet"
+    }
+  ]
+}
