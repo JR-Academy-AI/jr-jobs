@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T08:57:44+11:00",
+  "auMode": "过渡",
+  "cnMode": "淡季",
+  "sources": ["atlassian.com", "seek.com.au", "nowcoder.com"],
+  "stats": {
+    "auCandidates": 42,
+    "auLive": 2,
+    "cnCandidates": 28,
+    "cnLive": 4
+  },
+  "jobs": [
+    {
+      "market": "AU",
+      "title": "Machine Learning Intern, 2026 Summer Australia",
+      "company": "Atlassian",
+      "location": "Sydney, NSW",
+      "category": "ML Engineer",
+      "level": "Graduate",
+      "applyUrl": "https://www.atlassian.com/company/careers/details/23865",
+      "description": "The role centres on building machine learning and predictive models for product and growth problems, and on turning business problems into reliable software. Interns work with cross-functional partners to deploy models that deliver measurable value. The minimum qualifications are: Availability for the full 12-week program. Current enrolment in a degree program, with a Master's preferred, and a return to study after the internship, with graduation by January 2028. Experience writing software in Python, Scala, or Spark, with SQL as a bonus. Coursework or projects in model development and evaluation, plus experience with experimentation, feature engineering, and data pipelines.",
+      "snippet": "The role centres on building machine learning and predictive models for product and growth problems, and on turning business problems into reliable software. Interns work with cross-functional partners to deploy models that deliver measurable value. The minimum qualifications are: Availability for the full 12-week program. Current enrolment in a degree program, with a Master's preferred, and a return to study after the internship, with graduation by January 2028. Experience writing software in Python, Scala, or Spark, with SQL as a bonus. Coursework or projects in model development and evaluation, plus experience with experimentation, feature engineering, and data pipelines.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "AU",
+      "title": "Senior Software Engineer (Data Tracking Platform)",
+      "company": "SEEK Limited",
+      "location": "Melbourne, VIC",
+      "category": "Data Engineer",
+      "level": "Senior",
+      "applyUrl": "https://www.seek.com.au/job/58999020",
+      "description": "The role sits in SEEK's Data Engineering group and works on the company's Data Tracking system, which covers the software components that build and ship that platform. The engineer would build and run the system, set technical direction with partners, and mentor colleagues. Must-have skills: Experience building reliable, testable software in Java, Scala, or TypeScript, plus secure coding. Experience with large-scale streaming and batch data systems, and with event messaging tools such as Kafka, Flink, or Kinesis, is also required. Other required skills include cloud experience, infrastructure-as-code, and monitoring tools.",
+      "snippet": "The role sits in SEEK's Data Engineering group and works on the company's Data Tracking system, which covers the software components that build and ship that platform. The engineer would build and run the system, set technical direction with partners, and mentor colleagues. Must-have skills: Experience building reliable, testable software in Java, Scala, or TypeScript, plus secure coding. Experience with large-scale streaming and batch data systems, and with event messaging tools such as Kafka, Flink, or Kinesis, is also required. Other required skills include cloud experience, infrastructure-as-code, and monitoring tools.",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "AI创新产品部_平台产品经理",
+      "company": "百度",
+      "location": "北京",
+      "category": "AI Product / PM",
+      "level": "Mid",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/285718",
+      "description": "主要涉及生成式大模型的用户产品和后台系统建设，制定产品设计方案与迭代版本计划，协调资源推进项目交付，并规划生成式大模型的产品路线。任职要求：需要有AI产品或互联网产品的工作经验，并对生成式大模型有热情；了解预训练语言模型、精调和提示工程等底层技术；具备结构化思维、数据敏感度和较强的沟通推动能力。",
+      "snippet": "主要涉及生成式大模型的用户产品和后台系统建设，制定产品设计方案与迭代版本计划，协调资源推进项目交付，并规划生成式大模型的产品路线。任职要求：需要有AI产品或互联网产品的工作经验，并对生成式大模型有热情；了解预训练语言模型、精调和提示工程等底层技术；具备结构化思维、数据敏感度和较强的沟通推动能力。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "NLP算法工程师-AI-Lab",
+      "company": "字节跳动",
+      "location": "北京",
+      "category": "ML Engineer",
+      "level": "Mid",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/25133",
+      "description": "该页面的职责侧重于为产品提出AI解决方案和模型、推动AI技术工程化，以及开发新技术原型。要求包括扎实的概率统计和数值优化基础，能快速读懂并评估前沿论文，并有机器学习、信息抽取、机器翻译等方面的研发经验。",
+      "snippet": "该页面的职责侧重于为产品提出AI解决方案和模型、推动AI技术工程化，以及开发新技术原型。要求包括扎实的概率统计和数值优化基础，能快速读懂并评估前沿论文，并有机器学习、信息抽取、机器翻译等方面的研发经验。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "AI算法工程师",
+      "company": "小米",
+      "location": "上海",
+      "category": "AI Engineer",
+      "level": "Mid",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/74438",
+      "description": "职责偏向图像/视频算法,包括相机算法在手机平台上的优化与落地、模型小型化及硬件加速。任职要求包括计算机或自动化、图像处理、模式识别、计算机视觉等相关专业背景,熟悉主流深度学习框架,并精通C/C++。",
+      "snippet": "职责偏向图像/视频算法,包括相机算法在手机平台上的优化与落地、模型小型化及硬件加速。任职要求包括计算机或自动化、图像处理、模式识别、计算机视觉等相关专业背景,熟悉主流深度学习框架,并精通C/C++。",
+      "descriptionSource": "search-snippet"
+    },
+    {
+      "market": "CN",
+      "title": "算法工程师 机器学习、图像、决策、控制",
+      "company": "大疆创新",
+      "location": "深圳",
+      "category": "ML Engineer",
+      "level": "Mid",
+      "applyUrl": "https://www.nowcoder.com/jobs/detail/56319",
+      "description": "岗位需要负责机器人智能模块中建图、规划与控制等环节的方案设计与研发，并跟进工业界和学术界的新技术，开发基于视觉、激光雷达等感知传感器开发功能。任职要求包括计算机或机器人相关专业本科及以上学历、两年以上经验、较强的C/C++能力，以及对Linux和ROS的熟悉程度。",
+      "snippet": "岗位需要负责机器人智能模块中建图、规划与控制等环节的方案设计与研发，并跟进工业界和学术界的新技术，开发基于视觉、激光雷达等感知传感器开发功能。任职要求包括计算机或机器人相关专业本科及以上学历、两年以上经验、较强的C/C++能力，以及对Linux和ROS的熟悉程度。",
+      "descriptionSource": "search-snippet"
+    }
+  ]
+}
